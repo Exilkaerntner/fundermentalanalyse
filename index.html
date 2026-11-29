@@ -349,7 +349,7 @@ footer a:hover{color:#ffffff !important;text-decoration:underline;}
 }
 .pub-link:hover{background:var(--light-grey);border-color:#aaa;}
 
-/* ===== PROGNOSE 2025–2026 ===== */
+/* ===== PROGNOSE 2025–2028 ===== */
 .prg-grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;}
 .prg-two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px;}
 @media(max-width:900px){.prg-grid2,.prg-two{grid-template-columns:1fr;}}
@@ -385,6 +385,13 @@ footer a:hover{color:#ffffff !important;text-decoration:underline;}
 .prg-refs li{display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:baseline;}
 .prg-refs code{font-family:ui-monospace,Consolas,monospace;font-size:.76rem;background:var(--light-grey);padding:0 4px;color:var(--dark);}
 .prg-refs strong{color:var(--dark);}
+.prg-stack{display:grid;gap:8px;}
+.prg-stack > *{min-width:0;}
+.prg-atab{min-width:900px;}
+.prg-atab td{vertical-align:middle;}
+.prg-atab .prg-in{width:58px;}
+.prg-atab .prg-unit .warn-badge{margin-left:4px;}
+#prg-assump-src{margin-top:16px;}
 @media(prefers-reduced-motion:reduce){.prg-btn{transition:none;}}
 /* ===== AKZENT PAGE HIDDEN ===== */
 #page-akzent { display: none !important; }
@@ -628,6 +635,11 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
         <table class="fin-table upd-table">
           <thead><tr><th class="upd-l" id="upd-h0">Datum</th><th class="upd-l" id="upd-h1">Bereich</th><th class="upd-l" id="upd-h2">Änderung</th></tr></thead>
           <tbody>
+            <tr><td class="upd-l upd-d" id="upd-d3-13" data-t="upd-d3">29.11.2026</td><td class="upd-l" id="upd-a13">Quellen</td><td class="upd-l" id="upd-c13">Investor-Relations-Seite des Unternehmens am 29.11.2026 geprüft. Neu seit der Vorversion: Finanzinformation zum 3. Quartal 2026 (13.11.2026); Halbjahresbericht 2026 und Geschäftsbericht 2025 jetzt im Volltext ausgewertet. Titel und Inhalt der drei Dokumente stimmen überein. Zwei Einträge der IR-Seite verweisen auf falsche Dateien (Skript Q1 2026 → Skript Q1 2025; ein Eintrag „Skript Q3 2026“ → Skript Q2 2026); sie wurden nicht verwendet.</td></tr>
+            <tr><td class="upd-l upd-d" id="upd-d3-14" data-t="upd-d3">29.11.2026</td><td class="upd-l" id="upd-a14">Bilanz, G&amp;V, Cash Flow</td><td class="upd-l" id="upd-c14">Spalte 2025 gegen den geprüften Konzernabschluss im Geschäftsbericht 2025 abgeglichen (bisherige Quelle: Finanzinformation zum 4. Quartal 2025, laut Projektanweisung nur noch Abgleichsquelle). Alle Werte 2025 und die Vorjahresspalte 2024 stimmen Zeile für Zeile überein; keine Zahl geändert. Die Fußnoten nennen jetzt den Geschäftsbericht als Quelle.</td></tr>
+            <tr><td class="upd-l upd-d" id="upd-d3-15" data-t="upd-d3">29.11.2026</td><td class="upd-l" id="upd-a15">ESG</td><td class="upd-l" id="upd-c15">Spalte 2025 aus dem Nachhaltigkeitsbericht 2025 ergänzt: Scope 1 54.900 t, Scope 2 marktbasiert 199.800 t und standortbasiert 285.500 t CO₂e, Wasserentnahme 3.979 Tsd. m³, Abfall 11.000 t, Recyclinganteil 59 % (rechnerisch), LTIFR 1,61, Schwerequote 21,4. Korrigiert: Netto-Emissionen 2025 von 166.200 auf 168.000 t und Energieverbrauch von 751.100 auf 757.800 MWh (bisher laut Investorenpräsentation). Netto-Emissionen 2024 (173.100 t) bestätigt. Neue Bezugsgröße der Unfallraten mit ¹ gekennzeichnet; Weiterbildungsstunden 2025 nicht berichtet („—“).</td></tr>
+            <tr><td class="upd-l upd-d" id="upd-d3-16" data-t="upd-d3">29.11.2026</td><td class="upd-l" id="upd-a16">Prognose</td><td class="upd-l" id="upd-c16">Zeitraum auf 2025–2028 erweitert (Basisjahr 2024, 2025 als Rückwärtstest). Annahmen A1–A4 je Jahr aus dem Planungsblatt „GuV mit Planung 2025–2027“ (Spalten S–V), 2028 = 2027: A1 rechnerisch aus drei Segmentzeilen, A2 Zeile Umsatzkosten, A4 Zeile Beschäftigte (σ = 0); σ aus der Eingabezeile der Simulation. A3 Liquidität steht nicht im Blatt und behält die bisherige Vorgabe. Annahmentabelle je Jahr editierbar, Prognosetabelle in zwei Teilen, Faktoren bis 2028.</td></tr>
+            <tr><td class="upd-l upd-d" id="upd-d3-17" data-t="upd-d3">29.11.2026</td><td class="upd-l" id="upd-a17">Prognose</td><td class="upd-l" id="upd-c17">Rückwärtstest 2025 gegen den Geschäftsbericht 2025. Abgleich 2026 mit dem 1. Halbjahr und den 9 Monaten laut Finanzinformation zum 3. Quartal 2026, als unterjährig und ungeprüft gekennzeichnet (EBIT 9 Monate mit Veräußerungsgewinn von 377 Mio. €). „Annahmen zum Hinterfragen“ neu gefasst und um H7 (Verkäufe von Geschäftsbereichen 2026, Strukturbruch) und H8 (Zufallswerte im Planungsblatt) ergänzt; Widersprüche des Planungsbriefs und Formelabweichungen im Blatt mit △ gekennzeichnet.</td></tr>
             <tr><td class="upd-l upd-d" id="upd-d2-12" data-t="upd-d2">05.11.2026</td><td class="upd-l" id="upd-a12">ESG, Prognose</td><td class="upd-l" id="upd-c12">Beide Seiten als Testversion gekennzeichnet, die weiter überarbeitet wird: rotes Etikett „Testversion · in Überarbeitung“ im Seitenkopf und ein Hinweisbalken am Seitenanfang, in allen drei Sprachen. Zahlen, Tabellen, Diagramme und Berechnungen unverändert.</td></tr>
             <tr><td class="upd-l upd-d" id="upd-d1-0" data-t="upd-d1">04.11.2026</td><td class="upd-l" id="upd-a1">Alle Analyseseiten</td><td class="upd-l" id="upd-c1">Zeitraum auf 2021–2025 umgestellt (Geschäftsbericht 2025 vom 20.03.2026, Vorgabe 3.1). Die Spalte 2020 entfällt und mit ihr die Kennzeichnung ¹ der älteren Bilanzgliederung 2020. Jede Zahl 2025 über die Vorjahresspalte 2024 gegengeprüft.</td></tr>
             <tr><td class="upd-l upd-d" id="upd-d1-1" data-t="upd-d1">04.11.2026</td><td class="upd-l" id="upd-a2">Bilanz, G&amp;V, Cash Flow</td><td class="upd-l" id="upd-c2">Einleitung in einfacher Sprache am Seitenanfang ergänzt (Vorgabe 2.1). Auf ESG und Prognose steht die Einleitung jetzt ebenfalls vor dem Quellenhinweis.</td></tr>
@@ -802,7 +814,7 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
           </tbody>
         </table>
       </div>
-      <p class="fn" id="bilanz-fn1">Anm.: 2025 laut Konzernbilanz der Finanzinformation zum 4. Quartal 2025; Summen und Hauptposten stimmen mit der verdichteten Bilanz im Konzernlagebericht des Geschäftsberichts 2025 überein, die Vorjahresspalte 2024 Zeile für Zeile mit dieser Seite. △ Sonstige lfr. finanzielle Vermögenswerte 2021: 187 Mio. € laut Geschäftsbericht, 147 Mio. € in den Detaildaten des Mastersheets. Alle anderen Positionen: OK.</p>
+      <p class="fn" id="bilanz-fn1">Anm.: 2025 laut Konzernbilanz im Geschäftsbericht 2025; Abgleich mit der Finanzinformation zum 4. Quartal 2025: alle Positionen identisch (OK). Die Vorjahresspalte 2024 des Geschäftsberichts 2025 stimmt Zeile für Zeile mit dieser Seite überein. △ Sonstige lfr. finanzielle Vermögenswerte 2021: 187 Mio. € laut Geschäftsbericht, 147 Mio. € in den Detaildaten des Mastersheets. Alle anderen Positionen: OK.</p>
     </div>
 
     <!-- PASSIVA -->
@@ -842,7 +854,7 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
           </tbody>
         </table>
       </div>
-      <p class="fn" id="bilanz-fn2">Anm.: △ Das Eigenkapital 2021 steht im Mastersheet mit 315 Mio. €; laut Geschäftsbericht 2021 und rechnerischer Summe sind es 3.150 Mio. €. Maßgeblich ist der Geschäftsbericht. 2025: Laut Finanzinformation Q4/2025 enthält der Cashflow einen einmaligen Zufluss aus dem Wechsel des Pensionstreuhänders (IAS 19); im selben Jahr stiegen die Leistungen an Arbeitnehmer von 150 auf 513 Mio. €.</p>
+      <p class="fn" id="bilanz-fn2">Anm.: △ Das Eigenkapital 2021 steht im Mastersheet mit 315 Mio. €; laut Geschäftsbericht 2021 und rechnerischer Summe sind es 3.150 Mio. €. Maßgeblich ist der Geschäftsbericht. 2025: Laut Geschäftsbericht 2025 enthält der Cashflow einen einmaligen Zufluss aus dem Wechsel des Pensionstreuhänders (IAS 19); im selben Jahr stiegen die Leistungen an Arbeitnehmer von 150 auf 513 Mio. €.</p>
     </div>
 
     <!-- BILANZ CHARTS -->
@@ -968,7 +980,7 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
           </tbody>
         </table>
       </div>
-      <p class="fn" id="cf-fn">Quellen: Kapitalflussrechnungen der Geschäftsberichte 2021 (2021), 2023 (2022), 2024 (2023 reklassifiziert, 2024) und 2025 (Finanzinformation Q4/2025; Vorjahresspalte 2024 identisch mit dieser Seite). ¹ Ältere Gliederung: Gezahlte Zinsen stehen 2021–2022 im Finanzierungs-Cashflow, ab 2023 im operativen Cashflow (2023 ursprünglich: OCF 674, Finanzierungs-CF 245). OK Abschreibungen: Übereinstimmung mit dem Mastersheet (2022–2024). △ Finanzierungs-Cashflow: Das Mastersheet zeigt für 2023 den ursprünglichen Wert 245 Mio. €. △ Netto-Cashflow: weicht von der Veränderung der Zahlungsmittel laut Bilanz ab (Prüfung nach 3.3); die Differenz steht in der Zeile „Wechselkurs- und sonstige Effekte“. „Rechnerisch“ = Differenz zur jeweiligen Summe. 2025 enthält in der übrigen Investitionstätigkeit einen einmaligen Zufluss von 391 Mio. € aus dem Verkauf finanzieller Vermögenswerte (Wechsel des Pensionstreuhänders, IAS 19) und Investitionszuschüsse von 83 Mio. €. Anfangsbestand 2021: 1.597 Mio. € (31.12.2020).</p>
+      <p class="fn" id="cf-fn">Quellen: Kapitalflussrechnungen der Geschäftsberichte 2021 (2021), 2023 (2022), 2024 (2023 reklassifiziert, 2024) und 2025 (2025; Vorjahresspalte 2024 identisch mit dieser Seite; Abgleich mit der Finanzinformation zum 4. Quartal 2025: OK). ¹ Ältere Gliederung: Gezahlte Zinsen stehen 2021–2022 im Finanzierungs-Cashflow, ab 2023 im operativen Cashflow (2023 ursprünglich: OCF 674, Finanzierungs-CF 245). OK Abschreibungen: Übereinstimmung mit dem Mastersheet (2022–2024). △ Finanzierungs-Cashflow: Das Mastersheet zeigt für 2023 den ursprünglichen Wert 245 Mio. €. △ Netto-Cashflow: weicht von der Veränderung der Zahlungsmittel laut Bilanz ab (Prüfung nach 3.3); die Differenz steht in der Zeile „Wechselkurs- und sonstige Effekte“. „Rechnerisch“ = Differenz zur jeweiligen Summe. 2025 enthält in der übrigen Investitionstätigkeit einen einmaligen Zufluss von 391 Mio. € aus dem Verkauf finanzieller Vermögenswerte (Wechsel des Pensionstreuhänders, IAS 19) und Investitionszuschüsse von 83 Mio. €. Anfangsbestand 2021: 1.597 Mio. € (31.12.2020).</p>
     </div>
 
     <div id="cf-cchart" class="tab-content">
@@ -1013,25 +1025,25 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
           <thead><tr><th id="eh0">Position</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr></thead>
           <tbody>
             <tr class="section-header"><td colspan="6" id="esa">UMWELT</td></tr>
-            <tr><td><span id="e1">THG-Emissionen Scope 1 (t CO₂e)</span> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td>46.600</td><td>65.500</td><td>51.700</td><td>53.100</td><td><span class="esg-ph">…</span></td></tr>
-            <tr><td><span id="e2">THG-Emissionen Scope 2, marktbasiert (t CO₂e)</span> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td>261.700</td><td>230.500</td><td>229.400</td><td>211.600</td><td><span class="esg-ph">…</span></td></tr>
-            <tr><td><span id="e3">THG-Emissionen Scope 2, standortbasiert (t CO₂e)</span> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td>321.400</td><td>291.000</td><td>292.900</td><td>308.600</td><td><span class="esg-ph">…</span></td></tr>
-            <tr class="subtotal"><td><strong><span id="e4t">Netto-THG-Emissionen Scope 1 + 2, marktbasiert (t CO₂e)</span></strong> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td><strong>308.300</strong></td><td><strong>280.900</strong></td><td><strong>234.400</strong></td><td><strong>173.100</strong></td><td><strong>166.200<sup>²</sup></strong></td></tr>
-            <tr><td><span id="e5">Energieverbrauch gesamt (MWh)</span> <span class="esg-tag">E1-5</span> <span class="ok-badge">OK</span></td><td>892.400</td><td>830.400</td><td>785.400</td><td>799.000</td><td>751.100</td></tr>
+            <tr><td><span id="e1">THG-Emissionen Scope 1 (t CO₂e)</span> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td>46.600</td><td>65.500</td><td>51.700</td><td>53.100</td><td>54.900</td></tr>
+            <tr><td><span id="e2">THG-Emissionen Scope 2, marktbasiert (t CO₂e)</span> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td>261.700</td><td>230.500</td><td>229.400</td><td>211.600</td><td>199.800</td></tr>
+            <tr><td><span id="e3">THG-Emissionen Scope 2, standortbasiert (t CO₂e)</span> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td>321.400</td><td>291.000</td><td>292.900</td><td>308.600</td><td>285.500</td></tr>
+            <tr class="subtotal"><td><strong><span id="e4t">Netto-THG-Emissionen Scope 1 + 2, marktbasiert (t CO₂e)</span></strong> <span class="esg-tag">E1-6</span> <span class="ok-badge">OK</span></td><td><strong>308.300</strong></td><td><strong>280.900</strong></td><td><strong>234.400</strong></td><td><strong>173.100</strong></td><td><strong>168.000</strong></td></tr>
+            <tr><td><span id="e5">Energieverbrauch gesamt (MWh)</span> <span class="esg-tag">E1-5</span> <span class="ok-badge">OK</span></td><td>892.400</td><td>830.400</td><td>785.400</td><td>799.000</td><td>757.800</td></tr>
             <tr><td><span id="e6">Anteil erneuerbarer Strom</span> <span class="esg-tag">E1-5</span> <span class="warn-badge">△</span></td><td>—</td><td>39 %</td><td>49 %</td><td>61 %</td><td>63 %</td></tr>
-            <tr><td><span id="e7">Wasserentnahme (Tsd. m³)</span> <span class="esg-tag">E3-4</span> <span class="ok-badge">OK</span></td><td>4.110</td><td>3.980</td><td>3.962</td><td>4.194</td><td><span class="esg-ph">…</span></td></tr>
-            <tr><td><span id="e8">Abfall gesamt (t)</span> <span class="esg-tag">E5-5</span> <span class="ok-badge">OK</span></td><td>15.700</td><td>13.200</td><td>11.800</td><td>12.100</td><td><span class="esg-ph">…</span></td></tr>
-            <tr><td><span id="e9">Anteil Abfall zum Recycling</span> <span class="esg-tag">E5-5</span> <span class="ok-badge">OK</span></td><td>54 %</td><td>55 %</td><td>52 %</td><td>50 %</td><td><span class="esg-ph">…</span></td></tr>
+            <tr><td><span id="e7">Wasserentnahme (Tsd. m³)</span> <span class="esg-tag">E3-4</span> <span class="ok-badge">OK</span></td><td>4.110</td><td>3.980</td><td>3.962</td><td>4.194</td><td>3.979</td></tr>
+            <tr><td><span id="e8">Abfall gesamt (t)</span> <span class="esg-tag">E5-5</span> <span class="ok-badge">OK</span></td><td>15.700</td><td>13.200</td><td>11.800</td><td>12.100</td><td>11.000</td></tr>
+            <tr><td><span id="e9">Anteil Abfall zum Recycling</span> <span class="esg-tag">E5-5</span> <span class="ok-badge">OK</span></td><td>54 %</td><td>55 %</td><td>52 %</td><td>50 %</td><td>59 %<sup>²</sup></td></tr>
             <tr class="section-header"><td colspan="6" id="esb">SOZIALES</td></tr>
             <tr><td><span id="e10">Mitarbeiter zum 31.12.</span> <span class="esg-tag">S1-6</span> <span class="ok-badge">OK</span></td><td>24.499</td><td>22.461</td><td>20.378</td><td>19.665</td><td>19.120</td></tr>
             <tr><td><span id="e11">Mitarbeiter im Jahresdurchschnitt (Vollzeitäquivalente)</span> <span class="esg-tag">S1-6</span></td><td>26.130</td><td>23.322</td><td>20.530</td><td>19.577</td><td>18.896</td></tr>
-            <tr><td><span id="e12">Unfallrate mit Ausfalltagen (LTIFR)</span> <span class="esg-tag">S1-14</span> <span class="ok-badge">OK</span></td><td>0,23</td><td>0,27</td><td>0,24</td><td>0,22</td><td><span class="esg-ph">…</span></td></tr>
-            <tr><td><span id="e13">Schwerequote der Unfälle</span> <span class="esg-tag">S1-14</span> <span class="ok-badge">OK</span></td><td>7,4</td><td>4,7</td><td>5,2</td><td>6,1</td><td><span class="esg-ph">…</span></td></tr>
-            <tr><td><span id="e14">Weiterbildungsstunden je Mitarbeiter (Ø)</span> <span class="esg-tag">S1-13</span> <span class="ok-badge">OK</span></td><td>—</td><td>6,4</td><td>9,4</td><td>9,0</td><td><span class="esg-ph">…</span></td></tr>
+            <tr><td><span id="e12">Unfallrate mit Ausfalltagen (LTIFR)</span> <span class="esg-tag">S1-14</span> <span class="ok-badge">OK</span></td><td>0,23<sup>¹</sup></td><td>0,27<sup>¹</sup></td><td>0,24<sup>¹</sup></td><td>0,22<sup>¹</sup></td><td>1,61</td></tr>
+            <tr><td><span id="e13">Schwerequote der Unfälle</span> <span class="esg-tag">S1-14</span> <span class="ok-badge">OK</span></td><td>7,4<sup>¹</sup></td><td>4,7<sup>¹</sup></td><td>5,2<sup>¹</sup></td><td>6,1<sup>¹</sup></td><td>21,4</td></tr>
+            <tr><td><span id="e14">Weiterbildungsstunden je Mitarbeiter (Ø)</span> <span class="esg-tag">S1-13</span> <span class="ok-badge">OK</span></td><td>—</td><td>6,4</td><td>9,4</td><td>9,0</td><td>—</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="fn" id="esg-fn">Anm.: 2021–2024 laut Nachhaltigkeitsbericht 2024; OK = Übereinstimmung mit dem Mastersheet (2022–2024). 2025: Netto-Emissionen, Energieverbrauch und Anteil erneuerbarer Strom laut ESG-Investorenpräsentation (August 2026) zum Nachhaltigkeitsbericht 2025; Mitarbeiter laut Konzernlagebericht 2025. ² Die Präsentation nennt für 2024 netto 176.000 t CO₂e statt 173.100 t (Abweichung 1,7 % – OK; offenbar neu berechneter Vorjahreswert). „…“ = Platzhalter: Wert 2025 noch nicht übernommen, weil die Kennzahlentabellen des Nachhaltigkeitsberichts 2025 im lesbaren Text nicht enthalten sind. „—“ = im Bericht nicht ausgewiesen. △ Anteil erneuerbarer Strom: Das Mastersheet nennt diesen Wert „Anteil erneuerbarer Energien“; bezogen auf den gesamten Energieverbrauch lag der Anteil 2024 bei 50 %. ESRS-Kürzel: E1-5 Energie, E1-6 Treibhausgase, E3-4 Wasser, E5-5 Abfall, S1-6 Belegschaft, S1-13 Weiterbildung, S1-14 Arbeitssicherheit. Governance-Kennzahlen und ESG-Ratings sind nicht enthalten, weil sie in den Unterlagen nicht vollständig belegt sind.</p>
+      <p class="fn" id="esg-fn">Anm.: 2021–2024 laut Nachhaltigkeitsbericht 2024 (Fünfjahresübersichten), 2025 laut Nachhaltigkeitsbericht im Geschäftsbericht 2025 (Kennzahlen nach ESRS); OK = Übereinstimmung mit dem Mastersheet (2022–2024). Der Bericht 2025 bestätigt für 2024 Scope 1, Scope 2 und die Netto-Emissionen von 173.100 t CO₂e; die ESG-Investorenpräsentation (August 2026) nannte dafür 176.000 t. Ihre Werte 2025 (netto 166.200 t, Energie 751.100 MWh) weichen um 1,1 % bzw. 0,9 % vom Bericht ab – OK; maßgeblich ist der Bericht. ¹ Unfallraten bis 2024 je 200.000 Arbeitsstunden, ab 2025 je 1.000.000 Arbeitsstunden; auf der alten Basis entspräche das 2025 rechnerisch einer LTIFR von 0,32 und einer Schwerequote von 4,3. ² Rechnerisch: Abfall zum Recycling 6.500 t ÷ Abfall gesamt 11.000 t. „—“ = im Bericht nicht ausgewiesen (Weiterbildungsstunden nennt der Bericht 2025 nicht). △ Anteil erneuerbarer Strom: Das Mastersheet nennt diesen Wert „Anteil erneuerbarer Energien“; bezogen auf den gesamten Energieverbrauch lag der Anteil 2024 bei 50 % und 2025 bei 51 %. ESRS-Kürzel: E1-5 Energie, E1-6 Treibhausgase, E3-4 Wasser, E5-5 Abfall, S1-6 Belegschaft, S1-13 Weiterbildung, S1-14 Arbeitssicherheit. Governance-Kennzahlen und ESG-Ratings sind nicht enthalten, weil sie in den Unterlagen nicht vollständig belegt sind.</p>
     </div>
     <div id="esg-echart" class="tab-content">
       <div class="chart-grid">
@@ -1042,12 +1054,12 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
   </div>
 </div>
 
-<!-- ==================== PROGNOSE 2025–2026 ==================== -->
+<!-- ==================== PROGNOSE 2025–2028 ==================== -->
 <div id="page-prognose" class="page">
   <div class="page-header">
     <div class="page-header-inner">
       <span class="tv-badge" data-t="tv-badge">Testversion · in Überarbeitung</span>
-      <h1 id="prg-title">Prognose 2025–2026</h1>
+      <h1 id="prg-title">Prognose 2025–2028</h1>
       <p class="subtitle" id="prg-sub">Monte-Carlo-Simulation · 10.000 Läufe · Basisjahr 2024 · Angaben in Mio. €</p>
     </div>
   </div>
@@ -1058,55 +1070,55 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
     </div>
     <div class="e-card">
       <h2 id="prg-intro-h">Worum geht es?</h2>
-      <p id="prg-intro">Diese Seite schaut von 2024 aus zwei Jahre in die Zukunft. Niemand kennt die Zukunft genau – deshalb rechnet der Computer 10.000 mögliche Verläufe durch, so als würde man 10.000-mal würfeln. Daraus ergeben sich ein mittlerer Wert (Basis) sowie ein schlechter und ein guter Fall. Unten sieht man außerdem, wie die inzwischen bekannten Ist-Zahlen für 2025 und das erste Halbjahr 2026 dazu passen.</p>
+      <p id="prg-intro">Diese Seite schaut von 2024 aus vier Jahre in die Zukunft, bis 2028. Niemand kennt die Zukunft genau – deshalb rechnet der Computer 10.000 mögliche Verläufe durch, so als würde man 10.000-mal würfeln. Daraus ergeben sich ein mittlerer Wert (Basis) sowie ein schlechter und ein guter Fall. Die Annahmen stammen aus der Planungstabelle des Projekts. Das Jahr 2025 ist schon vorbei: Es dient als Probe, ob das Modell richtig gelegen hätte. Für 2026 zeigt die Seite, wie die bis Ende September bekannten Zahlen dazu passen.</p>
     </div>
     <div class="disclaimer">
-      <strong id="prg-disc-lbl">Methodik:</strong> <span id="prg-disc-txt">Modellrechnung auf Basis der Startwerte 2024 aus G&amp;V und Bilanz dieser Plattform. Jede Zeile beruht auf einer benannten Annahme (A1–A4) und einem Rechenschritt (R1–R7). Keine Anlageberatung.</span>
+      <strong id="prg-disc-lbl">Methodik:</strong> <span id="prg-disc-txt">Modellrechnung auf Basis der Startwerte 2024 aus G&amp;V und Bilanz dieser Plattform und der Annahmen des Planungsblatts „GuV mit Planung 2025–2027“. Jede Zeile beruht auf einer benannten Annahme (A1–A4) und einem Rechenschritt (R1–R7). Keine Unternehmensprognose, keine Anlageberatung.</span>
     </div>
 
 
-    <div class="prg-grid2">
+    <div class="prg-stack">
       <div>
         <div class="section-label" id="prg-lbl-start">Startwerte 2024</div>
         <div class="fin-table-wrap"><table class="fin-table" id="prg-start"></table></div>
       </div>
       <div>
         <div class="section-label" id="prg-lbl-assump">Annahmen</div>
-        <p class="prg-note" id="prg-assump-note">Trend μ und Volatilität σ pro Jahr. Änderungen rechnen die Simulation sofort neu.</p>
-        <div class="fin-table-wrap"><table class="fin-table" id="prg-assump">
-          <thead><tr><th id="prgh-nr">Nr.</th><th class="prg-l" id="prgh-assump">Annahme</th><th id="prgh-trend">Trend μ</th><th id="prgh-vol">Volatilität σ</th></tr></thead>
-          <tbody id="prg-assump-body"></tbody>
-        </table></div>
+        <p class="prg-note" id="prg-assump-note">Trend μ (mittleres Wachstum pro Jahr) und Volatilität σ (typische Schwankung um diesen Mittelwert), Jahr für Jahr. Vorgabewerte aus dem Planungsblatt „GuV mit Planung 2025–2027“ im Mastersheet; 2028 übernimmt die Werte 2027. Änderungen rechnen die Simulation sofort neu.</p>
+        <div class="fin-table-wrap"><table class="fin-table prg-table prg-atab" id="prg-assump"></table></div>
         <div class="prg-actions">
           <button type="button" class="prg-btn" id="prg-reset">Ausgangsannahmen wiederherstellen</button>
           <span id="prg-meta"></span>
         </div>
         <p class="prg-err" id="prg-err" hidden></p>
+        <p class="prg-note" id="prg-assump-src">A1 rechnerisch: Das Blatt plant den Umsatz in drei Segmenten. μ = Summe aus Segment-μ × Umsatzanteil 2024 (42,2 % / 28,6 % / 29,2 % von 3.429 Mio. €); σ = Wurzel aus der Summe von (Anteil × Segment-σ)², weil das Blatt die Segmente unabhängig zieht. Die σ-Werte stehen nicht in den Spalten S–V, sondern in der Eingabezeile „Sigma“ der Simulation im selben Blatt. A2: Zeile Umsatzkosten (H3). A3: Das Blatt enthält keine Liquiditätsannahme; übernommen ist die bisherige Vorgabe der Projektanweisung. A4: Zeile Beschäftigte mit festen Werten ohne Zufallsziehung, daher σ = 0. △ Planungsbrief FY2025–2027: Mitarbeiter 19.270 / 18.886 / 18.509 (je rund −2 %) statt −2 % / −1 % / 0 %; Liquidität 300 / 380 / 480 Mio. € (passt nicht zum Ist 2024 von 1.098 Mio. €). Es gilt das Blatt. △ Im Blatt rechnet der Plan die Umsatzkosten mit dem Wachstum des größten Segments statt mit der eigenen Zeile, und 2026 wachsen alle drei Segmente mit dessen Rate; der Planumsatz steigt daher 2026 um 7,3 % statt um die hier verwendeten 6,0 %.</p>
       </div>
     </div>
 
     <div class="section-label" id="prg-lbl-prog">Prognose nach Perioden</div>
     <p class="prg-note" id="prg-prog-note">Unter jedem Wert steht seine Berechnung. Die Kürzel unter jeder Position nennen die Annahme (A) und den Rechenschritt (R), auf denen die Zeile beruht.</p>
     <div class="fin-table-wrap"><table class="fin-table prg-table" id="prg-prog"></table></div>
+    <div class="fin-table-wrap"><table class="fin-table prg-table" id="prg-prog2"></table></div>
     <p class="prg-note" id="prg-legend"></p>
 
     <div class="section-label" id="prg-lbl-fak">Simulierte Faktoren</div>
     <p class="prg-note" id="prg-fak-note">Faktor = Wert im Jahr ÷ Startwert 2024. Die Faktoren hängen nur von den Annahmen A1–A4 ab. Jeder Prognosewert ist Startwert × Faktor.</p>
     <div class="fin-table-wrap"><table class="fin-table prg-table" id="prg-fak"></table></div>
 
-    <div class="section-label" id="prg-lbl-ist">Abgleich mit Ist-Zahlen: Geschäftsjahr 2025</div>
-    <p class="prg-note" id="prg-ist-note">Ist laut Geschäftsbericht 2025 (Mio. €, Personalbestand zum 31.12.). Die Modellwerte stammen live aus der Simulation oben und ändern sich mit den Annahmen. Kosten 2025 = Umsatz − EBIT (R4).</p>
+    <div class="section-label" id="prg-lbl-ist">Rückwärtstest: Modell 2025 gegen das Ist laut Geschäftsbericht 2025</div>
+    <p class="prg-note" id="prg-ist-note">Das Jahr 2025 ist abgeschlossen. Der Vergleich zeigt, ob das Modell von 2024 aus richtig gelegen hätte. Ist laut Geschäftsbericht 2025 (Mio. €, Personalbestand zum 31.12.). Die Modellwerte stammen live aus der Simulation oben und ändern sich mit den Annahmen. Kosten 2025 = Umsatz − EBIT (R4).</p>
     <div class="fin-table-wrap"><table class="fin-table prg-table" id="prg-ist"></table></div>
-    <div class="section-label" id="prg-lbl-hj">Ist-Zahlen 1. Halbjahr 2026</div>
-    <p class="prg-note" id="prg-hj-note">Quelle: Halbjahresbericht 2026 (ungeprüft), Mio. €. Für Halbjahre rechnet das Modell keine Werte.</p>
-    <div class="fin-table-wrap"><table class="fin-table" id="prg-hj"></table></div>
+    <div class="section-label" id="prg-lbl-hj">Abgleich 2026 mit unterjährigen Ist-Zahlen (bis 30.09.2026)</div>
+    <p class="prg-note" id="prg-hj-note">Unterjährig und ungeprüft: 1. Halbjahr laut Halbjahresbericht 2026, 9 Monate laut Finanzinformation zum 3. Quartal 2026 (13.11.2026). Umsatz, Kosten und EBIT laufen über das Jahr auf und sind daher kleiner als die Gesamtjahreswerte des Modells. Die Liquidität ist ein Stichtagswert (30.06.2026, 30.09.2026, Vorjahr 30.09.2025) und direkt vergleichbar.</p>
+    <div class="fin-table-wrap"><table class="fin-table prg-table" id="prg-hj"></table></div>
+    <p class="prg-note" id="prg-hj-fn">¹ Enthält einen einmaligen Gewinn von 377 Mio. € aus dem Verkauf eines Geschäftsbereichs; ohne ihn rechnerisch 11 Mio. €. ² Durchschnitt des 1. Halbjahres (Vorjahr: 18.974). ³ Gerundete Angabe ohne Stichtag aus der Unternehmensbeschreibung in der Finanzinformation zum 3. Quartal 2026. Kosten = Umsatz − EBIT (rechnerisch).</p>
 
     <div class="prg-two">
       <div class="e-card">
         <h2 id="prg-rw-h">Rechenweg</h2>
         <ol class="prg-refs">
-          <li><span class="prg-tag">R1</span><span id="prg-r1">Wachstum je Jahr und Lauf: <code>g = μ + σ × Z</code>, Z ist eine standardnormalverteilte Zufallszahl. Jede Größe und jedes Jahr erhält ein eigenes Z.</span></li>
-          <li><span class="prg-tag">R2</span><span id="prg-r2"><code>Faktor 2025 = 1 + g<sub>2025</sub></code>; <code>Faktor 2026 = Faktor 2025 × (1 + g<sub>2026</sub>)</code>.</span></li>
+          <li><span class="prg-tag">R1</span><span id="prg-r1">Wachstum je Jahr und Lauf: <code>g = μ + σ × Z</code>, Z ist eine standardnormalverteilte Zufallszahl. μ und σ gelten je Jahr laut Annahmentabelle; jede Größe und jedes Jahr erhält ein eigenes Z.</span></li>
+          <li><span class="prg-tag">R2</span><span id="prg-r2"><code>Faktor 2025 = 1 + g<sub>2025</sub></code>; danach <code>Faktor t = Faktor t−1 × (1 + g<sub>t</sub>)</code> für 2026, 2027 und 2028.</span></li>
           <li><span class="prg-tag">R3</span><span id="prg-r3"><code>Wert = Startwert 2024 × Faktor</code>. Gerechnet wird mit dem angezeigten, auf vier Stellen gerundeten Faktor; so lässt sich jede Zelle von Hand nachrechnen.</span></li>
           <li><span class="prg-tag">R4</span><span id="prg-r4"><code>Kosten 2024 = Umsatz 2024 − EBIT 2024</code>. Kosten umfassen damit alle operativen Aufwendungen bis zum EBIT.</span></li>
           <li><span class="prg-tag">R5</span><span id="prg-r5"><code>EBIT je Lauf = Umsatz je Lauf − Kosten je Lauf</code>. Das EBIT-Szenario ist das Perzentil dieser 10.000 Ergebnisse.</span></li>
@@ -1119,15 +1131,17 @@ header .lang-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
         <ol class="prg-refs">
           <li><span class="prg-tag">H1</span><span id="prg-h1"><strong>Abgrenzung der Kosten.</strong> Kosten = Umsatz − EBIT. Eine engere Abgrenzung verändert Kosten- und EBIT-Zeile.</span></li>
           <li><span class="prg-tag">H2</span><span id="prg-h2"><strong>Unabhängigkeit.</strong> Umsatz und Kosten schwanken unabhängig voneinander. Laufen sie teilweise mit, wird die EBIT-Spanne deutlich schmaler.</span></li>
-          <li><span class="prg-tag">H3</span><span id="prg-h3"><strong>Kostenvolatilität 20 %.</strong> Doppelt so hoch wie beim Umsatz; weil die Kostenbasis über dem Umsatz liegt, bestimmt sie die EBIT-Spanne fast allein.</span></li>
-          <li><span class="prg-tag">H4</span><span id="prg-h4"><strong>Liquidität ohne Ergebnisbezug.</strong> Sie wächst im Mittel um 1 %, obwohl das EBIT 2024 bei −547 Mio. € liegt. In Wirklichkeit fiel sie bis 30.06.2025 auf 511 Mio. € und stieg bis 31.12.2025 durch einmalige Zuflüsse auf 1.483 Mio. € – solche Sprünge bildet das Modell nicht ab.</span></li>
-          <li><span class="prg-tag">H5</span><span id="prg-h5"><strong>Personalbestand.</strong> ±20 % Schwankung pro Jahr ist für eine Belegschaft viel, und der Personalbestand wirkt nicht auf die Kosten. Mehr Personal (P90) gilt hier als optimistisch.</span></li>
-          <li><span class="prg-tag">H6</span><span id="prg-h6"><strong>Basisjahr 2024.</strong> Der Konzernabschluss 2025 liegt inzwischen vor. Das Basisjahr bleibt vorerst 2024, damit sich das Modell am Ist 2025 messen lässt (Tabelle oben). Eine neue Prognose würde 2025 als Basisjahr nehmen und 2026–2027 rechnen.</span></li>
+          <li><span class="prg-tag">H3</span><span id="prg-h3"><strong>Kostenannahme aus einer Teilzeile.</strong> A2 stammt aus der Planungszeile Umsatzkosten (μ −2,05 % bis −3,96 %, σ 1,0 % bis 3,0 %), gilt hier aber für alle Kosten bis zum EBIT – auch für die einmalige Belastung von 576 Mio. € aus einem 2024 eingestellten Entwicklungsprojekt. Deshalb liegen die Modellkosten 2025 weit über dem Ist. Mit σ von nur 1–3 % bestimmt jetzt der Umsatz die EBIT-Spanne.</span></li>
+          <li><span class="prg-tag">H4</span><span id="prg-h4"><strong>Liquidität ohne Ergebnisbezug und ohne Planwert.</strong> Das Planungsblatt enthält keine Liquiditätsannahme; A3 übernimmt die bisherige Vorgabe (+1 % / 10 %). In Wirklichkeit springt die Liquidität mit Anleihen, Rückzahlungen und Verkaufserlösen: 511 Mio. € (30.06.2025), 1.483 Mio. € (31.12.2025), 994 Mio. € (30.06.2026), 1.392 Mio. € (30.09.2026). Solche Sprünge bildet das Modell nicht ab.</span></li>
+          <li><span class="prg-tag">H5</span><span id="prg-h5"><strong>Personalbestand.</strong> Das Planungsblatt setzt feste Werte (−2 % / −1 % / 0 %) ohne Schwankung; alle drei Fälle sind daher gleich. Es bezeichnet die Zeile als Durchschnitt, der Startwert 19.665 ist aber der Stand zum 31.12.2024 (Jahresdurchschnitt 19.577 Vollzeitäquivalente). Mehr Personal (P90) gilt hier als optimistisch; der Personalbestand wirkt nicht auf die Kosten.</span></li>
+          <li><span class="prg-tag">H6</span><span id="prg-h6"><strong>Basisjahr 2024.</strong> Das Modell startet bewusst 2024, obwohl das Ist 2025 vorliegt: So dient 2025 als Rückwärtstest (Tabelle oben). Die Annahmen gelten unverändert für 2025–2028; das Blatt plant nur bis 2027, für 2028 werden die Werte 2027 fortgeschrieben.</span></li>
+          <li><span class="prg-tag">H7</span><span id="prg-h7"><strong>Verkäufe von Geschäftsbereichen 2026.</strong> 2026 hat das Unternehmen zwei Geschäftsbereiche verkauft. Das senkt den Umsatz (für das 4. Quartal 2026 erwartet das Unternehmen dadurch rund 75 Mio. € weniger als im Vorjahresquartal) und bringt einmalige Veräußerungsgewinne ins EBIT (9 Monate: 377 Mio. €). Solche Strukturbrüche bildet das Modell nicht ab.</span></li>
+          <li><span class="prg-tag">H8</span><span id="prg-h8"><strong>Zufallswerte im Planungsblatt.</strong> Die Spalten S–V sind Mittelwerte aus 1.000 Zufallsziehungen, die Excel bei jeder Neuberechnung neu zieht. Übernommen sind die in der Datei gespeicherten Werte; nach einer Neuberechnung weichen sie um einige Zehntelprozentpunkte ab.</span></li>
         </ol>
       </div>
     </div>
 
-    <p class="fn" id="prg-fn">Anm.: Personalbestand = Mitarbeiter zum 31.12.2024 laut Geschäftsbericht (Stichtagswert; Jahresdurchschnitt 19.577 Vollzeitäquivalente). EBIT 2024 laut Geschäftsbericht −547 Mio. € (Mastersheet −549 Mio. € als Summe gerundeter Einzelposten; Abweichung 0,4 % – OK). Ist-Werte 2025 laut Geschäftsbericht 2025, 1. Halbjahr 2026 laut ungeprüftem Halbjahresbericht. Modellrechnung; keine Unternehmensprognose und keine Anlageberatung.</p>
+    <p class="fn" id="prg-fn">Anm.: Personalbestand = Mitarbeiter zum 31.12.2024 laut Geschäftsbericht (Stichtagswert; Jahresdurchschnitt 19.577 Vollzeitäquivalente). EBIT 2024 laut Geschäftsbericht −547 Mio. € (bestätigt durch die Vorjahresspalte im Geschäftsbericht 2025; Mastersheet −549 Mio. € als Summe gerundeter Einzelposten, Abweichung 0,4 % – OK). Ist 2025 laut Geschäftsbericht 2025 (Abgleich mit der Ad-hoc-Mitteilung zum Gesamtjahr 2025: OK). 2026: Halbjahresbericht 2026 und Finanzinformation zum 3. Quartal 2026, beide ungeprüft. Modellrechnung; keine Unternehmensprognose und keine Anlageberatung.</p>
   </div>
 </div>
 
@@ -1234,7 +1248,10 @@ const D = {
   stLiab:     [3001, 2717, 2455, 2514, 2028],
   ltLiab:     [3493, 3281, 3042, 3153, 3836],
   headcount:  [24499, 22461, 20378, 19665, 19120],      // Mitarbeiter zum 31.12. laut Geschäftsberichten
-  h1:         {rev26:1601, rev25:1595, ebit26:-27, ebit25:50, cash0626:994, cash1225:1483},  // Halbjahresbericht 2026 (ungeprüft)
+  ytd26:      {h1:{rev:1601, ebit:-27, cash:994, empAvg:18382},      // Halbjahresbericht 2026 (ungeprüft): 1. Halbjahr, Zahlungsmittel 30.06.2026, Ø Beschäftigte 1. Hj.
+               m9:{rev:2430, ebit:388, cash:1392, empApprox:18500},  // Finanzinformation Q3 2026 (ungeprüft): 9 Monate, Zahlungsmittel 30.09.2026, „rund 18.500“ ohne Stichtag
+               m9py:{rev:2448, ebit:87, cash:979},                   // Vorjahr: 9 Monate 2025, Zahlungsmittel 30.09.2025
+               divest9m:377},                                        // Ergebnis aus dem Verkauf von Geschäftsbereichen, 9 Monate 2026
   peers:      {labels:['Peer A','Peer B','Peer C','Peer D'], ocf2024:[167, 125, 2780, 2076]}
 };
 const C = { RED:'#E3120B', DARK:'#0C0C0C', BLUE:'#006BA2', CYAN:'#3EBCD2', GREEN:'#379A8B', YELLOW:'#EBB434', GREY:'#758D99' };   // Palette nach The Economist
@@ -1373,7 +1390,7 @@ function buildCfCharts() {
     barDs(L('cl-peer-ocf'),peerOCF,peerOCF.map((_,i)=>i===0?C.RED:C.BLUE))
   ]);
 }
-const ESG_DATA = {ghg:[308300,280900,234400,173100,166200], energy:[892400,830400,785400,799000,751100]};   // 2021–2025
+const ESG_DATA = {ghg:[308300,280900,234400,173100,168000], energy:[892400,830400,785400,799000,757800]};   // 2021–2025 (2025 laut Nachhaltigkeitsbericht im Geschäftsbericht 2025)
 function buildEsgCharts() {
   mkChart('chart-esg-ghg','bar',YEARS,[barDs(L('cl-ghg'),ESG_DATA.ghg,C.GREEN)]);
   mkChart('chart-esg-energy','bar',YEARS,[barDs(L('cl-energy'),ESG_DATA.energy,C.BLUE)]);
@@ -1475,8 +1492,8 @@ const T = {
     'p24t':'BILANZSUMME',
     'bc1':'Bilanzsumme (Mio. €)','bc2':'Eigenkapital und Fremdkapital (Mio. €)',
     'bc3':'Kurz- und langfristige Vermögenswerte (Mio. €)','bc4':'Eigenkapitalquote (%)',
-    'bilanz-fn1':'Anm.: 2025 laut Konzernbilanz der Finanzinformation zum 4. Quartal 2025; Summen und Hauptposten stimmen mit der verdichteten Bilanz im Konzernlagebericht des Geschäftsberichts 2025 überein, die Vorjahresspalte 2024 Zeile für Zeile mit dieser Seite. △ Sonstige lfr. finanzielle Vermögenswerte 2021: 187 Mio. € laut Geschäftsbericht, 147 Mio. € in den Detaildaten des Mastersheets. Alle anderen Positionen: OK.',
-    'bilanz-fn2':'Anm.: △ Das Eigenkapital 2021 steht im Mastersheet mit 315 Mio. €; laut Geschäftsbericht 2021 und rechnerischer Summe sind es 3.150 Mio. €. Maßgeblich ist der Geschäftsbericht. 2025: Laut Finanzinformation Q4/2025 enthält der Cashflow einen einmaligen Zufluss aus dem Wechsel des Pensionstreuhänders (IAS 19); im selben Jahr stiegen die Leistungen an Arbeitnehmer von 150 auf 513 Mio. €.',
+    'bilanz-fn1':'Anm.: 2025 laut Konzernbilanz im Geschäftsbericht 2025; Abgleich mit der Finanzinformation zum 4. Quartal 2025: alle Positionen identisch (OK). Die Vorjahresspalte 2024 des Geschäftsberichts 2025 stimmt Zeile für Zeile mit dieser Seite überein. △ Sonstige lfr. finanzielle Vermögenswerte 2021: 187 Mio. € laut Geschäftsbericht, 147 Mio. € in den Detaildaten des Mastersheets. Alle anderen Positionen: OK.',
+    'bilanz-fn2':'Anm.: △ Das Eigenkapital 2021 steht im Mastersheet mit 315 Mio. €; laut Geschäftsbericht 2021 und rechnerischer Summe sind es 3.150 Mio. €. Maßgeblich ist der Geschäftsbericht. 2025: Laut Geschäftsbericht 2025 enthält der Cashflow einen einmaligen Zufluss aus dem Wechsel des Pensionstreuhänders (IAS 19); im selben Jahr stiegen die Leistungen an Arbeitnehmer von 150 auf 513 Mio. €.',
     // guv
     'guv-title':'Gewinn- &amp; Verlustrechnung','guv-sub':'Konzern-G&amp;V nach IFRS · Angaben in Mio. € · 2021–2025',
     'guv-disc-lbl':'Datenquelle:','guv-disc-txt':'IFRS-Konzernabschlüsse 2021–2025. Abgleich mit dem Mastersheet. Toleranz ≤ 5 %.',
@@ -1512,7 +1529,7 @@ const T = {
     'cf11t':'Finanzierungs-Cashflow',
     'cf12t':'NETTO-CASHFLOW (OCF + ICF + FINANZIERUNGS-CF)',
     'cfc1':'Cashflow-Übersicht (Mio. €)','cfc2':'Kassenbestand (Mio. €)','cfc3':'OCF vs. Capex (Mio. €)','cfc4':'Peer Group: OCF 2024 (Mio. €)',
-    'cf-fn':'Quellen: Kapitalflussrechnungen der Geschäftsberichte 2021 (2021), 2023 (2022), 2024 (2023 reklassifiziert, 2024) und 2025 (Finanzinformation Q4/2025; Vorjahresspalte 2024 identisch mit dieser Seite). ¹ Ältere Gliederung: Gezahlte Zinsen stehen 2021–2022 im Finanzierungs-Cashflow, ab 2023 im operativen Cashflow (2023 ursprünglich: OCF 674, Finanzierungs-CF 245). OK Abschreibungen: Übereinstimmung mit dem Mastersheet (2022–2024). △ Finanzierungs-Cashflow: Das Mastersheet zeigt für 2023 den ursprünglichen Wert 245 Mio. €. △ Netto-Cashflow: weicht von der Veränderung der Zahlungsmittel laut Bilanz ab (Prüfung nach 3.3); die Differenz steht in der Zeile „Wechselkurs- und sonstige Effekte“. „Rechnerisch“ = Differenz zur jeweiligen Summe. 2025 enthält in der übrigen Investitionstätigkeit einen einmaligen Zufluss von 391 Mio. € aus dem Verkauf finanzieller Vermögenswerte (Wechsel des Pensionstreuhänders, IAS 19) und Investitionszuschüsse von 83 Mio. €. Anfangsbestand 2021: 1.597 Mio. € (31.12.2020).',
+    'cf-fn':'Quellen: Kapitalflussrechnungen der Geschäftsberichte 2021 (2021), 2023 (2022), 2024 (2023 reklassifiziert, 2024) und 2025 (2025; Vorjahresspalte 2024 identisch mit dieser Seite; Abgleich mit der Finanzinformation zum 4. Quartal 2025: OK). ¹ Ältere Gliederung: Gezahlte Zinsen stehen 2021–2022 im Finanzierungs-Cashflow, ab 2023 im operativen Cashflow (2023 ursprünglich: OCF 674, Finanzierungs-CF 245). OK Abschreibungen: Übereinstimmung mit dem Mastersheet (2022–2024). △ Finanzierungs-Cashflow: Das Mastersheet zeigt für 2023 den ursprünglichen Wert 245 Mio. €. △ Netto-Cashflow: weicht von der Veränderung der Zahlungsmittel laut Bilanz ab (Prüfung nach 3.3); die Differenz steht in der Zeile „Wechselkurs- und sonstige Effekte“. „Rechnerisch“ = Differenz zur jeweiligen Summe. 2025 enthält in der übrigen Investitionstätigkeit einen einmaligen Zufluss von 391 Mio. € aus dem Verkauf finanzieller Vermögenswerte (Wechsel des Pensionstreuhänders, IAS 19) und Investitionszuschüsse von 83 Mio. €. Anfangsbestand 2021: 1.597 Mio. € (31.12.2020).',
     'nav-esg':'ESG',
     'cvy1':'Kärnten',
     'cvy2':'Studium',
@@ -1551,7 +1568,7 @@ const T = {
     'e12':'Unfallrate mit Ausfalltagen (LTIFR)',
     'e13':'Schwerequote der Unfälle',
     'e14':'Weiterbildungsstunden je Mitarbeiter (Ø)',
-    'esg-fn':'Anm.: 2021–2024 laut Nachhaltigkeitsbericht 2024; OK = Übereinstimmung mit dem Mastersheet (2022–2024). 2025: Netto-Emissionen, Energieverbrauch und Anteil erneuerbarer Strom laut ESG-Investorenpräsentation (August 2026) zum Nachhaltigkeitsbericht 2025; Mitarbeiter laut Konzernlagebericht 2025. ² Die Präsentation nennt für 2024 netto 176.000 t CO₂e statt 173.100 t (Abweichung 1,7 % – OK; offenbar neu berechneter Vorjahreswert). „…“ = Platzhalter: Wert 2025 noch nicht übernommen, weil die Kennzahlentabellen des Nachhaltigkeitsberichts 2025 im lesbaren Text nicht enthalten sind. „—“ = im Bericht nicht ausgewiesen. △ Anteil erneuerbarer Strom: Das Mastersheet nennt diesen Wert „Anteil erneuerbarer Energien“; bezogen auf den gesamten Energieverbrauch lag der Anteil 2024 bei 50 %. ESRS-Kürzel: E1-5 Energie, E1-6 Treibhausgase, E3-4 Wasser, E5-5 Abfall, S1-6 Belegschaft, S1-13 Weiterbildung, S1-14 Arbeitssicherheit. Governance-Kennzahlen und ESG-Ratings sind nicht enthalten, weil sie in den Unterlagen nicht vollständig belegt sind.',
+    'esg-fn':'Anm.: 2021–2024 laut Nachhaltigkeitsbericht 2024 (Fünfjahresübersichten), 2025 laut Nachhaltigkeitsbericht im Geschäftsbericht 2025 (Kennzahlen nach ESRS); OK = Übereinstimmung mit dem Mastersheet (2022–2024). Der Bericht 2025 bestätigt für 2024 Scope 1, Scope 2 und die Netto-Emissionen von 173.100 t CO₂e; die ESG-Investorenpräsentation (August 2026) nannte dafür 176.000 t. Ihre Werte 2025 (netto 166.200 t, Energie 751.100 MWh) weichen um 1,1 % bzw. 0,9 % vom Bericht ab – OK; maßgeblich ist der Bericht. ¹ Unfallraten bis 2024 je 200.000 Arbeitsstunden, ab 2025 je 1.000.000 Arbeitsstunden; auf der alten Basis entspräche das 2025 rechnerisch einer LTIFR von 0,32 und einer Schwerequote von 4,3. ² Rechnerisch: Abfall zum Recycling 6.500 t ÷ Abfall gesamt 11.000 t. „—“ = im Bericht nicht ausgewiesen (Weiterbildungsstunden nennt der Bericht 2025 nicht). △ Anteil erneuerbarer Strom: Das Mastersheet nennt diesen Wert „Anteil erneuerbarer Energien“; bezogen auf den gesamten Energieverbrauch lag der Anteil 2024 bei 50 % und 2025 bei 51 %. ESRS-Kürzel: E1-5 Energie, E1-6 Treibhausgase, E3-4 Wasser, E5-5 Abfall, S1-6 Belegschaft, S1-13 Weiterbildung, S1-14 Arbeitssicherheit. Governance-Kennzahlen und ESG-Ratings sind nicht enthalten, weil sie in den Unterlagen nicht vollständig belegt sind.',
     'esgc1':'Netto-THG-Emissionen Scope 1 + 2 (t CO₂e)',
     'esgc2':'Energieverbrauch (MWh)',
     'cl-rev':'Umsatz',
@@ -1583,26 +1600,26 @@ const T = {
     'cl-ghg':'Netto-THG Scope 1 + 2',
     'cl-energy':'Energieverbrauch',
     'prg-intro-h':'Worum geht es?',
-    'prg-intro':'Diese Seite schaut von 2024 aus zwei Jahre in die Zukunft. Niemand kennt die Zukunft genau – deshalb rechnet der Computer 10.000 mögliche Verläufe durch, so als würde man 10.000-mal würfeln. Daraus ergeben sich ein mittlerer Wert (Basis) sowie ein schlechter und ein guter Fall. Unten sieht man außerdem, wie die inzwischen bekannten Ist-Zahlen für 2025 und das erste Halbjahr 2026 dazu passen.',
-    'prg-lbl-ist':'Abgleich mit Ist-Zahlen: Geschäftsjahr 2025',
-    'prg-ist-note':'Ist laut Geschäftsbericht 2025 (Mio. €, Personalbestand zum 31.12.). Die Modellwerte stammen live aus der Simulation oben und ändern sich mit den Annahmen. Kosten 2025 = Umsatz − EBIT (R4).',
+    'prg-intro':'Diese Seite schaut von 2024 aus vier Jahre in die Zukunft, bis 2028. Niemand kennt die Zukunft genau – deshalb rechnet der Computer 10.000 mögliche Verläufe durch, so als würde man 10.000-mal würfeln. Daraus ergeben sich ein mittlerer Wert (Basis) sowie ein schlechter und ein guter Fall. Die Annahmen stammen aus der Planungstabelle des Projekts. Das Jahr 2025 ist schon vorbei: Es dient als Probe, ob das Modell richtig gelegen hätte. Für 2026 zeigt die Seite, wie die bis Ende September bekannten Zahlen dazu passen.',
+    'prg-lbl-ist':'Rückwärtstest: Modell 2025 gegen das Ist laut Geschäftsbericht 2025',
+    'prg-ist-note':'Das Jahr 2025 ist abgeschlossen. Der Vergleich zeigt, ob das Modell von 2024 aus richtig gelegen hätte. Ist laut Geschäftsbericht 2025 (Mio. €, Personalbestand zum 31.12.). Die Modellwerte stammen live aus der Simulation oben und ändern sich mit den Annahmen. Kosten 2025 = Umsatz − EBIT (R4).',
     // prognose
     'nav-prognose':'Prognose',
-    'prg-title':'Prognose 2025–2026',
+    'prg-title':'Prognose 2025–2028',
     'prg-sub':'Monte-Carlo-Simulation · 10.000 Läufe · Basisjahr 2024 · Angaben in Mio. €',
     'prg-disc-lbl':'Methodik:',
-    'prg-disc-txt':'Modellrechnung auf Basis der Startwerte 2024 aus G&amp;V und Bilanz dieser Plattform. Jede Zeile beruht auf einer benannten Annahme (A1–A4) und einem Rechenschritt (R1–R7). Keine Anlageberatung.',
+    'prg-disc-txt':'Modellrechnung auf Basis der Startwerte 2024 aus G&amp;V und Bilanz dieser Plattform und der Annahmen des Planungsblatts „GuV mit Planung 2025–2027“. Jede Zeile beruht auf einer benannten Annahme (A1–A4) und einem Rechenschritt (R1–R7). Keine Unternehmensprognose, keine Anlageberatung.',
     'prg-lbl-start':'Startwerte 2024',
     'prg-lbl-assump':'Annahmen',
-    'prg-assump-note':'Trend μ und Volatilität σ pro Jahr. Änderungen rechnen die Simulation sofort neu.',
+    'prg-assump-note':'Trend μ (mittleres Wachstum pro Jahr) und Volatilität σ (typische Schwankung um diesen Mittelwert), Jahr für Jahr. Vorgabewerte aus dem Planungsblatt „GuV mit Planung 2025–2027“ im Mastersheet; 2028 übernimmt die Werte 2027. Änderungen rechnen die Simulation sofort neu.',
     'prg-reset':'Ausgangsannahmen wiederherstellen',
     'prg-lbl-prog':'Prognose nach Perioden',
     'prg-prog-note':'Unter jedem Wert steht seine Berechnung. Die Kürzel unter jeder Position nennen die Annahme (A) und den Rechenschritt (R), auf denen die Zeile beruht.',
     'prg-lbl-fak':'Simulierte Faktoren',
     'prg-fak-note':'Faktor = Wert im Jahr ÷ Startwert 2024. Die Faktoren hängen nur von den Annahmen A1–A4 ab. Jeder Prognosewert ist Startwert × Faktor.',
     'prg-rw-h':'Rechenweg',
-    'prg-r1':'Wachstum je Jahr und Lauf: <code>g = μ + σ × Z</code>, Z ist eine standardnormalverteilte Zufallszahl. Jede Größe und jedes Jahr erhält ein eigenes Z.',
-    'prg-r2':'<code>Faktor 2025 = 1 + g<sub>2025</sub></code>; <code>Faktor 2026 = Faktor 2025 × (1 + g<sub>2026</sub>)</code>.',
+    'prg-r1':'Wachstum je Jahr und Lauf: <code>g = μ + σ × Z</code>, Z ist eine standardnormalverteilte Zufallszahl. μ und σ gelten je Jahr laut Annahmentabelle; jede Größe und jedes Jahr erhält ein eigenes Z.',
+    'prg-r2':'<code>Faktor 2025 = 1 + g<sub>2025</sub></code>; danach <code>Faktor t = Faktor t−1 × (1 + g<sub>t</sub>)</code> für 2026, 2027 und 2028.',
     'prg-r3':'<code>Wert = Startwert 2024 × Faktor</code>. Gerechnet wird mit dem angezeigten, auf vier Stellen gerundeten Faktor; so lässt sich jede Zelle von Hand nachrechnen.',
     'prg-r4':'<code>Kosten 2024 = Umsatz 2024 − EBIT 2024</code>. Kosten umfassen damit alle operativen Aufwendungen bis zum EBIT.',
     'prg-r5':'<code>EBIT je Lauf = Umsatz je Lauf − Kosten je Lauf</code>. Das EBIT-Szenario ist das Perzentil dieser 10.000 Ergebnisse.',
@@ -1611,11 +1628,11 @@ const T = {
     'prg-hf-h':'Annahmen zum Hinterfragen',
     'prg-h1':'<strong>Abgrenzung der Kosten.</strong> Kosten = Umsatz − EBIT. Eine engere Abgrenzung verändert Kosten- und EBIT-Zeile.',
     'prg-h2':'<strong>Unabhängigkeit.</strong> Umsatz und Kosten schwanken unabhängig voneinander. Laufen sie teilweise mit, wird die EBIT-Spanne deutlich schmaler.',
-    'prg-h3':'<strong>Kostenvolatilität 20 %.</strong> Doppelt so hoch wie beim Umsatz; weil die Kostenbasis über dem Umsatz liegt, bestimmt sie die EBIT-Spanne fast allein.',
-    'prg-h4':'<strong>Liquidität ohne Ergebnisbezug.</strong> Sie wächst im Mittel um 1 %, obwohl das EBIT 2024 bei −547 Mio. € liegt. In Wirklichkeit fiel sie bis 30.06.2025 auf 511 Mio. € und stieg bis 31.12.2025 durch einmalige Zuflüsse auf 1.483 Mio. € – solche Sprünge bildet das Modell nicht ab.',
-    'prg-h5':'<strong>Personalbestand.</strong> ±20 % Schwankung pro Jahr ist für eine Belegschaft viel, und der Personalbestand wirkt nicht auf die Kosten. Mehr Personal (P90) gilt hier als optimistisch.',
-    'prg-h6':'<strong>Basisjahr 2024.</strong> Der Konzernabschluss 2025 liegt inzwischen vor. Das Basisjahr bleibt vorerst 2024, damit sich das Modell am Ist 2025 messen lässt (Tabelle oben). Eine neue Prognose würde 2025 als Basisjahr nehmen und 2026–2027 rechnen.',
-    'prg-fn':'Anm.: Personalbestand = Mitarbeiter zum 31.12.2024 laut Geschäftsbericht (Stichtagswert; Jahresdurchschnitt 19.577 Vollzeitäquivalente). EBIT 2024 laut Geschäftsbericht −547 Mio. € (Mastersheet −549 Mio. € als Summe gerundeter Einzelposten; Abweichung 0,4 % – OK). Ist-Werte 2025 laut Geschäftsbericht 2025, 1. Halbjahr 2026 laut ungeprüftem Halbjahresbericht. Modellrechnung; keine Unternehmensprognose und keine Anlageberatung.',
+    'prg-h3':'<strong>Kostenannahme aus einer Teilzeile.</strong> A2 stammt aus der Planungszeile Umsatzkosten (μ −2,05 % bis −3,96 %, σ 1,0 % bis 3,0 %), gilt hier aber für alle Kosten bis zum EBIT – auch für die einmalige Belastung von 576 Mio. € aus einem 2024 eingestellten Entwicklungsprojekt. Deshalb liegen die Modellkosten 2025 weit über dem Ist. Mit σ von nur 1–3 % bestimmt jetzt der Umsatz die EBIT-Spanne.',
+    'prg-h4':'<strong>Liquidität ohne Ergebnisbezug und ohne Planwert.</strong> Das Planungsblatt enthält keine Liquiditätsannahme; A3 übernimmt die bisherige Vorgabe (+1 % / 10 %). In Wirklichkeit springt die Liquidität mit Anleihen, Rückzahlungen und Verkaufserlösen: 511 Mio. € (30.06.2025), 1.483 Mio. € (31.12.2025), 994 Mio. € (30.06.2026), 1.392 Mio. € (30.09.2026). Solche Sprünge bildet das Modell nicht ab.',
+    'prg-h5':'<strong>Personalbestand.</strong> Das Planungsblatt setzt feste Werte (−2 % / −1 % / 0 %) ohne Schwankung; alle drei Fälle sind daher gleich. Es bezeichnet die Zeile als Durchschnitt, der Startwert 19.665 ist aber der Stand zum 31.12.2024 (Jahresdurchschnitt 19.577 Vollzeitäquivalente). Mehr Personal (P90) gilt hier als optimistisch; der Personalbestand wirkt nicht auf die Kosten.',
+    'prg-h6':'<strong>Basisjahr 2024.</strong> Das Modell startet bewusst 2024, obwohl das Ist 2025 vorliegt: So dient 2025 als Rückwärtstest (Tabelle oben). Die Annahmen gelten unverändert für 2025–2028; das Blatt plant nur bis 2027, für 2028 werden die Werte 2027 fortgeschrieben.',
+    'prg-fn':'Anm.: Personalbestand = Mitarbeiter zum 31.12.2024 laut Geschäftsbericht (Stichtagswert; Jahresdurchschnitt 19.577 Vollzeitäquivalente). EBIT 2024 laut Geschäftsbericht −547 Mio. € (bestätigt durch die Vorjahresspalte im Geschäftsbericht 2025; Mastersheet −549 Mio. € als Summe gerundeter Einzelposten, Abweichung 0,4 % – OK). Ist 2025 laut Geschäftsbericht 2025 (Abgleich mit der Ad-hoc-Mitteilung zum Gesamtjahr 2025: OK). 2026: Halbjahresbericht 2026 und Finanzinformation zum 3. Quartal 2026, beide ungeprüft. Modellrechnung; keine Unternehmensprognose und keine Anlageberatung.',
     'prgx-pos':'Position',
     'prgx-val':'Wert 2024',
     'prgx-src':'Quelle / Berechnung',
@@ -1625,8 +1642,6 @@ const T = {
     'prgx-opt':'Optimistisch',
     'prgx-nr':'Nr.',
     'prgx-assump':'Annahme',
-    'prgx-trend':'Trend μ',
-    'prgx-vol':'Volatilität σ',
     'prgx-U':'Umsatz',
     'prgx-K':'Kosten',
     'prgx-E':'EBIT',
@@ -1635,10 +1650,10 @@ const T = {
     'prgx-unit-m':'Mio. €',
     'prgx-unit-p':'Mitarbeiter, 31.12.',
     'prgx-derived':'abgeleitet',
-    'prgx-a1':'Umsatz steigend',
-    'prgx-a2':'Kosten leicht fallend',
-    'prgx-a3':'Liquidität leicht steigend',
-    'prgx-a4':'Personalbestand abnehmend',
+    'prgx-a1':'Umsatz',
+    'prgx-a2':'Kosten',
+    'prgx-a3':'Liquidität',
+    'prgx-a4':'Personalbestand',
     'prgx-srcU':'G&amp;V · Umsatzerlöse',
     'prgx-srcE':'G&amp;V · EBIT laut Geschäftsbericht 2024',
     'prgx-srcK':'R4 · Umsatz − EBIT',
@@ -1714,22 +1729,15 @@ const T = {
     'guv-intro':'Die Gewinn- und Verlustrechnung (G&amp;V) zeigt, was im ganzen Jahr hereingekommen und hinausgegangen ist. Ganz oben steht der Umsatz – das Geld für verkaufte Waren und Leistungen. Davon werden Schritt für Schritt die Kosten abgezogen: zuerst die Kosten der Herstellung, dann Forschung, Vertrieb und Verwaltung. Was danach übrig bleibt, heißt EBIT (Ergebnis vor Zinsen und Steuern). Nach Zinsen und Steuern bleibt das Ergebnis nach Steuern; ist es negativ, hat das Unternehmen einen Verlust gemacht.',
     'cf-intro-h':'Was zeigt der Cashflow?',
     'cf-intro':'Der Cashflow zeigt, wie viel echtes Geld in die Kasse geflossen ist und wofür es ausgegeben wurde. Ein Gewinn auf dem Papier ist nicht dasselbe wie Geld auf dem Konto: Abschreibungen – der rechnerische Wertverlust von Maschinen und Gebäuden – senken zum Beispiel den Gewinn, kosten aber im selben Jahr kein Geld. Die Tabelle trennt drei Quellen: das laufende Geschäft (operativer Cashflow), Investitionen (etwa in Maschinen) und die Finanzierung (zum Beispiel Kredite und Anleihen). Der Free Cashflow ist das Geld, das nach den Investitionen übrig bleibt.',
-    'prg-lbl-hj':'Ist-Zahlen 1. Halbjahr 2026',
-    'prg-hj-note':'Quelle: Halbjahresbericht 2026 (ungeprüft), Mio. €. Für Halbjahre rechnet das Modell keine Werte.',
+    'prg-lbl-hj':'Abgleich 2026 mit unterjährigen Ist-Zahlen (bis 30.09.2026)',
+    'prg-hj-note':'Unterjährig und ungeprüft: 1. Halbjahr laut Halbjahresbericht 2026, 9 Monate laut Finanzinformation zum 3. Quartal 2026 (13.11.2026). Umsatz, Kosten und EBIT laufen über das Jahr auf und sind daher kleiner als die Gesamtjahreswerte des Modells. Die Liquidität ist ein Stichtagswert (30.06.2026, 30.09.2026, Vorjahr 30.09.2025) und direkt vergleichbar.',
     'prgx-ist25':'Ist 2025',
     'prgx-assess':'Einordnung',
     'prgx-below':'schlechter als der pessimistische Fall',
     'prgx-lo':'zwischen pessimistisch und Basis',
     'prgx-hi':'zwischen Basis und optimistisch',
     'prgx-above':'besser als der optimistische Fall',
-    'prgx-h1now':'1. Hj. 2026',
-    'prgx-h1cmp':'Vergleichswert',
     'prgx-chg':'Veränderung',
-    'prgx-h1-U':'Umsatz',
-    'prgx-h1-E':'EBIT',
-    'prgx-h1-L':'Liquidität (30.06.2026)',
-    'prgx-h1-v25':'1. Hj. 2025',
-    'prgx-h1-vL':'31.12.2025',
     'ak-title':'Akzent Kurs',
     'ak-sub':'Kärntnerisch verstehen – für Einheimische und Wagemutige',
     'ak-intro':'Herzlich willkommen beim interaktiven Kärntner Dialekt-Quiz! Als gebürtiger Kärntner weiß ich: Kärntnerisch ist keine Sprache, die man lernt – man wird damit geboren, oder man kämpft sich durch. Testen Sie Ihr Wissen. Viel Erfolg – oder wie man in Kärnten sagt: <em>„Hoits eich!“</em>',
@@ -1741,6 +1749,40 @@ const T = {
     'ak-col1':'Kärntnerisch',
     'ak-col2':'Hochdeutsch',
     'ak-backbtn':'← Zurück',
+    // --- Update 29.11.2026 ---
+    'prg-assump-src':'A1 rechnerisch: Das Blatt plant den Umsatz in drei Segmenten. μ = Summe aus Segment-μ × Umsatzanteil 2024 (42,2 % / 28,6 % / 29,2 % von 3.429 Mio. €); σ = Wurzel aus der Summe von (Anteil × Segment-σ)², weil das Blatt die Segmente unabhängig zieht. Die σ-Werte stehen nicht in den Spalten S–V, sondern in der Eingabezeile „Sigma“ der Simulation im selben Blatt. A2: Zeile Umsatzkosten (H3). A3: Das Blatt enthält keine Liquiditätsannahme; übernommen ist die bisherige Vorgabe der Projektanweisung. A4: Zeile Beschäftigte mit festen Werten ohne Zufallsziehung, daher σ = 0. △ Planungsbrief FY2025–2027: Mitarbeiter 19.270 / 18.886 / 18.509 (je rund −2 %) statt −2 % / −1 % / 0 %; Liquidität 300 / 380 / 480 Mio. € (passt nicht zum Ist 2024 von 1.098 Mio. €). Es gilt das Blatt. △ Im Blatt rechnet der Plan die Umsatzkosten mit dem Wachstum des größten Segments statt mit der eigenen Zeile, und 2026 wachsen alle drei Segmente mit dessen Rate; der Planumsatz steigt daher 2026 um 7,3 % statt um die hier verwendeten 6,0 %.',
+    'prg-hj-fn':'¹ Enthält einen einmaligen Gewinn von 377 Mio. € aus dem Verkauf eines Geschäftsbereichs; ohne ihn rechnerisch 11 Mio. €. ² Durchschnitt des 1. Halbjahres (Vorjahr: 18.974). ³ Gerundete Angabe ohne Stichtag aus der Unternehmensbeschreibung in der Finanzinformation zum 3. Quartal 2026. Kosten = Umsatz − EBIT (rechnerisch).',
+    'prg-h7':'<strong>Verkäufe von Geschäftsbereichen 2026.</strong> 2026 hat das Unternehmen zwei Geschäftsbereiche verkauft. Das senkt den Umsatz (für das 4. Quartal 2026 erwartet das Unternehmen dadurch rund 75 Mio. € weniger als im Vorjahresquartal) und bringt einmalige Veräußerungsgewinne ins EBIT (9 Monate: 377 Mio. €). Solche Strukturbrüche bildet das Modell nicht ab.',
+    'prg-h8':'<strong>Zufallswerte im Planungsblatt.</strong> Die Spalten S–V sind Mittelwerte aus 1.000 Zufallsziehungen, die Excel bei jeder Neuberechnung neu zieht. Übernommen sind die in der Datei gespeicherten Werte; nach einer Neuberechnung weichen sie um einige Zehntelprozentpunkte ab.',
+    'prgx-a1s':'Blatt: drei Segmentzeilen, gewichtet (rechnerisch)',
+    'prgx-a2s':'Blatt: Zeile Umsatzkosten',
+    'prgx-a3s':'nicht im Blatt: bisherige Vorgabe',
+    'prgx-a4s':'Blatt: Zeile Beschäftigte, σ = 0',
+    'prgx-mu':'μ in %',
+    'prgx-sig':'σ in %',
+    'prgx-y28':'2028 (= 2027)',
+    'prgx-m26':'Modell 2026 (Gesamtjahr)',
+    'prgx-ytd':'Ist unterjährig (ungeprüft)',
+    'prgx-ytd-h1':'1. Hj. 2026',
+    'prgx-ytd-9m':'9 Monate 2026',
+    'prgx-ytd-py':'9 Monate 2025',
+    'prgx-chg9':'Veränderung 9 Monate',
+    'prgx-Kd':'Kosten (Umsatz − EBIT)',
+    'prgx-Ls':'Liquidität (Stichtag)',
+    'prgx-unit-p2':'Mitarbeiter',
+    'prgx-avg':'Ø',
+    'prgx-approx':'rund',
+    'upd-d3':'29.11.2026',
+    'upd-a13':'Quellen',
+    'upd-c13':'Investor-Relations-Seite des Unternehmens am 29.11.2026 geprüft. Neu seit der Vorversion: Finanzinformation zum 3. Quartal 2026 (13.11.2026); Halbjahresbericht 2026 und Geschäftsbericht 2025 jetzt im Volltext ausgewertet. Titel und Inhalt der drei Dokumente stimmen überein. Zwei Einträge der IR-Seite verweisen auf falsche Dateien (Skript Q1 2026 → Skript Q1 2025; ein Eintrag „Skript Q3 2026“ → Skript Q2 2026); sie wurden nicht verwendet.',
+    'upd-a14':'Bilanz, G&amp;V, Cash Flow',
+    'upd-c14':'Spalte 2025 gegen den geprüften Konzernabschluss im Geschäftsbericht 2025 abgeglichen (bisherige Quelle: Finanzinformation zum 4. Quartal 2025, laut Projektanweisung nur noch Abgleichsquelle). Alle Werte 2025 und die Vorjahresspalte 2024 stimmen Zeile für Zeile überein; keine Zahl geändert. Die Fußnoten nennen jetzt den Geschäftsbericht als Quelle.',
+    'upd-a15':'ESG',
+    'upd-c15':'Spalte 2025 aus dem Nachhaltigkeitsbericht 2025 ergänzt: Scope 1 54.900 t, Scope 2 marktbasiert 199.800 t und standortbasiert 285.500 t CO₂e, Wasserentnahme 3.979 Tsd. m³, Abfall 11.000 t, Recyclinganteil 59 % (rechnerisch), LTIFR 1,61, Schwerequote 21,4. Korrigiert: Netto-Emissionen 2025 von 166.200 auf 168.000 t und Energieverbrauch von 751.100 auf 757.800 MWh (bisher laut Investorenpräsentation). Netto-Emissionen 2024 (173.100 t) bestätigt. Neue Bezugsgröße der Unfallraten mit ¹ gekennzeichnet; Weiterbildungsstunden 2025 nicht berichtet („—“).',
+    'upd-a16':'Prognose',
+    'upd-c16':'Zeitraum auf 2025–2028 erweitert (Basisjahr 2024, 2025 als Rückwärtstest). Annahmen A1–A4 je Jahr aus dem Planungsblatt „GuV mit Planung 2025–2027“ (Spalten S–V), 2028 = 2027: A1 rechnerisch aus drei Segmentzeilen, A2 Zeile Umsatzkosten, A4 Zeile Beschäftigte (σ = 0); σ aus der Eingabezeile der Simulation. A3 Liquidität steht nicht im Blatt und behält die bisherige Vorgabe. Annahmentabelle je Jahr editierbar, Prognosetabelle in zwei Teilen, Faktoren bis 2028.',
+    'upd-a17':'Prognose',
+    'upd-c17':'Rückwärtstest 2025 gegen den Geschäftsbericht 2025. Abgleich 2026 mit dem 1. Halbjahr und den 9 Monaten laut Finanzinformation zum 3. Quartal 2026, als unterjährig und ungeprüft gekennzeichnet (EBIT 9 Monate mit Veräußerungsgewinn von 377 Mio. €). „Annahmen zum Hinterfragen“ neu gefasst und um H7 (Verkäufe von Geschäftsbereichen 2026, Strukturbruch) und H8 (Zufallswerte im Planungsblatt) ergänzt; Widersprüche des Planungsbriefs und Formelabweichungen im Blatt mit △ gekennzeichnet.',
     'ft-disc':'Alle Angaben ohne Gewähr. Keine Anlageberatung.',
     'ft-copy':'© 2025–2026 Manfred Stückler'
   },
@@ -1823,8 +1865,8 @@ const T = {
     'p24t':'TOTAL ASSETS',
     'bc1':'Total assets (€m)','bc2':'Equity and liabilities (€m)',
     'bc3':'Current and non-current assets (€m)','bc4':'Equity ratio (%)',
-    'bilanz-fn1':'Note: 2025 per the consolidated balance sheet in the Q4 2025 financial information; totals and main items agree with the condensed balance sheet in the group management report of the 2025 annual report, and the 2024 comparative column agrees line by line with this page. △ Other non-current financial assets 2021: €187m per annual report, €147m in the master sheet’s detailed data. All other items: OK.',
-    'bilanz-fn2':'Note: △ Equity 2021 is shown as €315m in the master sheet; according to the 2021 annual report and the arithmetic sum it is €3,150m. The annual report is authoritative. 2025: according to the Q4 2025 financial information, cash flow includes a one-off inflow from the change of pension trustee (IAS 19); in the same year employee benefit obligations rose from €150m to €513m.',
+    'bilanz-fn1':'Note: 2025 per the consolidated balance sheet in the 2025 annual report; cross-check with the Q4 2025 financial information: all items identical (OK). The 2024 comparative column of the 2025 annual report agrees line by line with this page. △ Other non-current financial assets 2021: €187m per annual report, €147m in the master sheet’s detailed data. All other items: OK.',
+    'bilanz-fn2':'Note: △ Equity 2021 is shown as €315m in the master sheet; according to the 2021 annual report and the arithmetic sum it is €3,150m. The annual report is authoritative. 2025: according to the 2025 annual report, cash flow includes a one-off inflow from the change of pension trustee (IAS 19); in the same year employee benefit obligations rose from €150m to €513m.',
     'guv-title':'Income Statement','guv-sub':'Consolidated P&amp;L (IFRS) · €m · 2021–2025',
     'guv-disc-lbl':'Data source:','guv-disc-txt':'IFRS consolidated financial statements 2021–2025. Reconciled with the master sheet. Tolerance ≤ 5%.',
     'gtab-table':'Table','gtab-chart':'Charts',
@@ -1858,7 +1900,7 @@ const T = {
     'cf11t':'Financing Cash Flow',
     'cf12t':'NET CASH FLOW (OCF + ICF + FINANCING CF)',
     'cfc1':'Cash Flow Overview (€m)','cfc2':'Cash &amp; Equivalents (€m)','cfc3':'OCF vs. Capex (€m)','cfc4':'Peer Group: OCF 2024 (€m)',
-    'cf-fn':'Sources: cash flow statements of the 2021 (2021), 2023 (2022), 2024 (2023 reclassified, 2024) and 2025 annual reports (Q4 2025 financial information; 2024 comparative column identical to this page). ¹ Older structure: interest paid is shown in financing cash flow for 2021–2022 and in operating cash flow from 2023 (2023 originally: OCF 674, financing CF 245). OK depreciation: agrees with the master sheet (2022–2024). △ Financing cash flow: the master sheet shows the original 2023 value of €245m. △ Net cash flow: differs from the change in cash per balance sheet (check under 3.3); the difference is shown in the line “Exchange-rate and other effects”. “Derived” = difference to the respective total. In 2025, other investing activities include a one-off inflow of €391m from the sale of financial assets (change of pension trustee, IAS 19) and investment grants of €83m. Opening balance 2021: €1,597m (31 Dec 2020).',
+    'cf-fn':'Sources: cash flow statements of the 2021 (2021), 2023 (2022), 2024 (2023 reclassified, 2024) and 2025 annual reports (2025; 2024 comparative column identical to this page; cross-check with the Q4 2025 financial information: OK). ¹ Older structure: interest paid is shown in financing cash flow for 2021–2022 and in operating cash flow from 2023 (2023 originally: OCF 674, financing CF 245). OK depreciation: agrees with the master sheet (2022–2024). △ Financing cash flow: the master sheet shows the original 2023 value of €245m. △ Net cash flow: differs from the change in cash per balance sheet (check under 3.3); the difference is shown in the line “Exchange-rate and other effects”. “Derived” = difference to the respective total. In 2025, other investing activities include a one-off inflow of €391m from the sale of financial assets (change of pension trustee, IAS 19) and investment grants of €83m. Opening balance 2021: €1,597m (31 Dec 2020).',
     'nav-esg':'ESG',
     'cvy1':'Carinthia',
     'cvy2':'Studies',
@@ -1897,7 +1939,7 @@ const T = {
     'e12':'Lost-time injury frequency rate (LTIFR)',
     'e13':'Accident severity rate',
     'e14':'Training hours per employee (avg.)',
-    'esg-fn':'Note: 2021–2024 per the 2024 sustainability report; OK = consistent with the master sheet (2022–2024). 2025: net emissions, energy consumption and share of renewable electricity per the ESG investor presentation (August 2026) on the 2025 sustainability report; employees per the 2025 group management report. ² The presentation shows net 176,000 t CO₂e for 2024 instead of 173,100 t (deviation 1.7% – OK; apparently a recalculated prior-year figure). “…” = placeholder: 2025 value not yet taken over because the indicator tables of the 2025 sustainability report are not contained in the readable text. “—” = not reported. △ Share of renewable electricity: the master sheet calls this figure “share of renewable energy”; relative to total energy consumption the share was 50% in 2024. ESRS codes: E1-5 energy, E1-6 greenhouse gases, E3-4 water, E5-5 waste, S1-6 workforce, S1-13 training, S1-14 health and safety. Governance indicators and ESG ratings are not included because they are not fully supported by the documents.',
+    'esg-fn':'Note: 2021–2024 per the 2024 sustainability report (five-year overviews), 2025 per the sustainability report in the 2025 annual report (ESRS indicators); OK = consistent with the master sheet (2022–2024). The 2025 report confirms the 2024 figures for Scope 1, Scope 2 and net emissions of 173,100 t CO₂e; the ESG investor presentation (August 2026) had shown 176,000 t. Its 2025 figures (net 166,200 t, energy 751,100 MWh) deviate from the report by 1.1% and 0.9% respectively – OK; the report is authoritative. ¹ Accident rates per 200,000 hours worked up to 2024 and per 1,000,000 hours worked from 2025; on the old basis, 2025 would correspond to an LTIFR of 0.32 and a severity rate of 4.3 (derived). ² Derived: waste for recycling 6,500 t ÷ total waste 11,000 t. “—” = not reported (the 2025 report does not state training hours). △ Share of renewable electricity: the master sheet calls this figure “share of renewable energy”; relative to total energy consumption the share was 50% in 2024 and 51% in 2025. ESRS codes: E1-5 energy, E1-6 greenhouse gases, E3-4 water, E5-5 waste, S1-6 workforce, S1-13 training, S1-14 health and safety. Governance indicators and ESG ratings are not included because they are not fully supported by the documents.',
     'esgc1':'Net GHG emissions scope 1 + 2 (t CO₂e)',
     'esgc2':'Energy consumption (MWh)',
     'cl-rev':'Revenue',
@@ -1929,26 +1971,26 @@ const T = {
     'cl-ghg':'Net GHG scope 1 + 2',
     'cl-energy':'Energy consumption',
     'prg-intro-h':'What is this about?',
-    'prg-intro':'Starting from 2024, this page looks two years ahead. Nobody knows the future exactly – so the computer works through 10,000 possible paths, much like rolling a die 10,000 times. This yields a middle value (base case) plus a bad and a good case. Further down you can see how the actual figures now known for 2025 and the first half of 2026 compare.',
-    'prg-lbl-ist':'Comparison with actual figures: financial year 2025',
-    'prg-ist-note':'Actual figures per the 2025 annual report (€m, headcount at 31 Dec). Model values come live from the simulation above and change with the assumptions. Costs 2025 = revenue − EBIT (R4).',
+    'prg-intro':'Starting from 2024, this page looks four years ahead, to 2028. Nobody knows the future exactly – so the computer works through 10,000 possible paths, much like rolling a die 10,000 times. This yields a middle value (base case) plus a bad and a good case. The assumptions come from the project’s planning table. 2025 is already over: it serves as a test of whether the model would have been right. For 2026 the page shows how the figures known up to the end of September compare.',
+    'prg-lbl-ist':'Backtest: model 2025 against actual figures per the 2025 annual report',
+    'prg-ist-note':'2025 is complete. The comparison shows whether the model, starting from 2024, would have been right. Actual figures per the 2025 annual report (€m, headcount at 31 Dec). Model values come live from the simulation above and change with the assumptions. Costs 2025 = revenue − EBIT (R4).',
     // prognose
     'nav-prognose':'Forecast',
-    'prg-title':'Forecast 2025–2026',
+    'prg-title':'Forecast 2025–2028',
     'prg-sub':'Monte Carlo simulation · 10,000 runs · Base year 2024 · Figures in €m',
     'prg-disc-lbl':'Method:',
-    'prg-disc-txt':'Model calculation based on the 2024 starting values from this platform’s P&amp;L and balance sheet. Each row rests on a named assumption (A1–A4) and a calculation step (R1–R7). Not investment advice.',
+    'prg-disc-txt':'Model calculation based on the 2024 starting values from this platform’s P&amp;L and balance sheet and on the assumptions of the planning sheet “GuV mit Planung 2025–2027” (P&amp;L plan). Each row rests on a named assumption (A1–A4) and a calculation step (R1–R7). Not a company forecast and not investment advice.',
     'prg-lbl-start':'Starting values 2024',
     'prg-lbl-assump':'Assumptions',
-    'prg-assump-note':'Annual trend μ and volatility σ. Changes re-run the simulation immediately.',
+    'prg-assump-note':'Trend μ (average growth per year) and volatility σ (typical fluctuation around that average), year by year. Default values from the planning sheet “GuV mit Planung 2025–2027” in the master sheet; 2028 carries forward the 2027 values. Changes re-run the simulation immediately.',
     'prg-reset':'Restore original assumptions',
     'prg-lbl-prog':'Forecast by period',
     'prg-prog-note':'Each value shows its calculation underneath. The codes under each item name the assumption (A) and calculation step (R) the row is based on.',
     'prg-lbl-fak':'Simulated factors',
     'prg-fak-note':'Factor = value in the year ÷ 2024 starting value. Factors depend only on assumptions A1–A4. Every forecast value is starting value × factor.',
     'prg-rw-h':'Calculation steps',
-    'prg-r1':'Growth per year and run: <code>g = μ + σ × Z</code>, where Z is a standard normal random number. Each item and each year draws its own Z.',
-    'prg-r2':'<code>Factor 2025 = 1 + g<sub>2025</sub></code>; <code>Factor 2026 = Factor 2025 × (1 + g<sub>2026</sub>)</code>.',
+    'prg-r1':'Growth per year and run: <code>g = μ + σ × Z</code>, where Z is a standard normally distributed random number. μ and σ apply per year as set in the assumptions table; each variable and each year gets its own Z.',
+    'prg-r2':'<code>Factor 2025 = 1 + g<sub>2025</sub></code>; then <code>Factor t = Factor t−1 × (1 + g<sub>t</sub>)</code> for 2026, 2027 and 2028.',
     'prg-r3':'<code>Value = 2024 starting value × factor</code>. The displayed factor, rounded to four decimals, is the one used, so every cell can be checked by hand.',
     'prg-r4':'<code>Costs 2024 = revenue 2024 − EBIT 2024</code>. Costs therefore cover all operating expenses down to EBIT.',
     'prg-r5':'<code>EBIT per run = revenue per run − costs per run</code>. The EBIT scenario is the percentile of these 10,000 results.',
@@ -1957,11 +1999,11 @@ const T = {
     'prg-hf-h':'Assumptions to challenge',
     'prg-h1':'<strong>Cost definition.</strong> Costs = revenue − EBIT. A narrower definition changes the cost and EBIT rows.',
     'prg-h2':'<strong>Independence.</strong> Revenue and costs fluctuate independently. If they partly move together, the EBIT range narrows considerably.',
-    'prg-h3':'<strong>Cost volatility of 20%.</strong> Twice that of revenue; because the cost base exceeds revenue, it drives almost the entire EBIT range.',
-    'prg-h4':'<strong>Liquidity unlinked to earnings.</strong> It grows by 1% on average although 2024 EBIT was −€547m. In reality it fell to €511m by 30 June 2025 and then rose to €1,483m by 31 December 2025 thanks to one-off inflows – jumps the model does not capture.',
-    'prg-h5':'<strong>Headcount.</strong> ±20% annual fluctuation is high for a workforce, and headcount does not feed into costs. A higher headcount (P90) counts as optimistic here.',
-    'prg-h6':'<strong>Base year 2024.</strong> The 2025 consolidated accounts are now available. The base year remains 2024 for now so that the model can be measured against actual 2025 (table above). A new forecast would take 2025 as base year and cover 2026–2027.',
-    'prg-fn':'Note: Headcount = employees at 31 Dec 2024 per annual report (year-end figure; annual average 19,577 full-time equivalents). EBIT 2024 per annual report −€547m (master sheet −€549m as the sum of rounded line items; deviation 0.4% – OK). Actual 2025 figures per the 2025 annual report, first half of 2026 per the unaudited half-year report. Model calculation; not a company forecast and not investment advice.',
+    'prg-h3':'<strong>Cost assumption taken from one sub-line.</strong> A2 comes from the plan line for cost of sales (μ −2.05% to −3.96%, σ 1.0% to 3.0%) but is applied here to all costs down to EBIT – including the one-off charge of €576m from a development project discontinued in 2024. Model costs for 2025 are therefore far above the actual figure. With σ of only 1–3%, revenue now drives the EBIT range.',
+    'prg-h4':'<strong>Liquidity without a link to earnings and without a plan value.</strong> The planning sheet contains no liquidity assumption; A3 keeps the previous default (+1% / 10%). In reality liquidity jumps with bond issues, repayments and sale proceeds: €511m (30 Jun 2025), €1,483m (31 Dec 2025), €994m (30 Jun 2026), €1,392m (30 Sep 2026). The model does not capture such jumps.',
+    'prg-h5':'<strong>Headcount.</strong> The planning sheet sets fixed values (−2% / −1% / 0%) without fluctuation, so all three cases are identical. It labels the line as an average, but the starting value of 19,665 is the headcount at 31 Dec 2024 (annual average 19,577 full-time equivalents). A higher headcount (P90) counts as optimistic here; headcount does not feed into costs.',
+    'prg-h6':'<strong>Base year 2024.</strong> The model deliberately starts in 2024 although actual 2025 figures are available: this way 2025 serves as a backtest (table above). The assumptions apply unchanged to 2025–2028; the sheet plans only to 2027, and 2028 carries forward the 2027 values.',
+    'prg-fn':'Note: Headcount = employees at 31 Dec 2024 per annual report (year-end figure; annual average 19,577 full-time equivalents). EBIT 2024 per annual report −€547m (confirmed by the prior-year column of the 2025 annual report; master sheet −€549m as the sum of rounded line items, deviation 0.4% – OK). Actual 2025 per the 2025 annual report (cross-check with the full-year 2025 ad hoc release: OK). 2026: half-year report 2026 and Q3 2026 financial information, both unaudited. Model calculation; not a company forecast and not investment advice.',
     'prgx-pos':'Item',
     'prgx-val':'Value 2024',
     'prgx-src':'Source / calculation',
@@ -1971,8 +2013,6 @@ const T = {
     'prgx-opt':'Optimistic',
     'prgx-nr':'No.',
     'prgx-assump':'Assumption',
-    'prgx-trend':'Trend μ',
-    'prgx-vol':'Volatility σ',
     'prgx-U':'Revenue',
     'prgx-K':'Costs',
     'prgx-E':'EBIT',
@@ -1981,10 +2021,10 @@ const T = {
     'prgx-unit-m':'€m',
     'prgx-unit-p':'employees, 31 Dec',
     'prgx-derived':'derived',
-    'prgx-a1':'Revenue rising',
-    'prgx-a2':'Costs slightly falling',
-    'prgx-a3':'Liquidity slightly rising',
-    'prgx-a4':'Headcount declining',
+    'prgx-a1':'Revenue',
+    'prgx-a2':'Costs',
+    'prgx-a3':'Liquidity',
+    'prgx-a4':'Headcount',
     'prgx-srcU':'P&amp;L · revenue',
     'prgx-srcE':'P&amp;L · EBIT per 2024 annual report',
     'prgx-srcK':'R4 · revenue − EBIT',
@@ -2059,22 +2099,15 @@ const T = {
     'guv-intro':'The income statement shows what came in and what went out over the whole year. At the top is revenue – the money received for goods and services sold. The costs are then deducted step by step: first the cost of making the products, then research, selling and administration. What is left is called EBIT (earnings before interest and taxes). After interest and taxes comes the net result; if it is negative, the company has made a loss.',
     'cf-intro-h':'What does the cash flow statement show?',
     'cf-intro':'The cash flow statement shows how much real money came in and what it was spent on. A profit on paper is not the same as money in the bank: depreciation – the accounting loss in value of machines and buildings – reduces profit, for example, but costs no money in the same year. The table separates three sources: day-to-day business (operating cash flow), investment (in machines, for instance) and financing (for example loans and bonds). Free cash flow is the money left over after investment.',
-    'prg-lbl-hj':'Actual figures, first half of 2026',
-    'prg-hj-note':'Source: half-year report 2026 (unaudited), €m. The model does not produce half-year values.',
+    'prg-lbl-hj':'2026 compared with intra-year actual figures (to 30 Sep 2026)',
+    'prg-hj-note':'Intra-year and unaudited: first half per the 2026 half-year report, nine months per the Q3 2026 financial information (13 Nov 2026). Revenue, costs and EBIT accumulate over the year and are therefore smaller than the model’s full-year values. Liquidity is a balance at a reporting date (30 Jun 2026, 30 Sep 2026, prior year 30 Sep 2025) and directly comparable.',
     'prgx-ist25':'Actual 2025',
     'prgx-assess':'Assessment',
     'prgx-below':'worse than the pessimistic case',
     'prgx-lo':'between pessimistic and base',
     'prgx-hi':'between base and optimistic',
     'prgx-above':'better than the optimistic case',
-    'prgx-h1now':'H1 2026',
-    'prgx-h1cmp':'Comparison',
     'prgx-chg':'Change',
-    'prgx-h1-U':'Revenue',
-    'prgx-h1-E':'EBIT',
-    'prgx-h1-L':'Liquidity (30 Jun 2026)',
-    'prgx-h1-v25':'H1 2025',
-    'prgx-h1-vL':'31 Dec 2025',
     'ak-title':'Accent Course',
     'ak-sub':'Understanding Carinthian – for locals and the daring',
     'ak-intro':'Welcome to the interactive Carinthian dialect quiz! As a native Carinthian I know: Carinthian is not a language you learn – you are either born with it or you fight your way through. Test your knowledge. Good luck – or, as they say in Carinthia: <em>“Hoits eich!”</em>',
@@ -2086,6 +2119,40 @@ const T = {
     'ak-col1':'Carinthian',
     'ak-col2':'Standard German',
     'ak-backbtn':'← Back',
+    // --- Update 29.11.2026 ---
+    'prg-assump-src':'A1 derived: the sheet plans revenue in three segments. μ = sum of segment μ × 2024 revenue share (42.2% / 28.6% / 29.2% of €3,429m); σ = square root of the sum of (share × segment σ)², because the sheet draws the segments independently. The σ values are not in columns S–V but in the simulation’s “Sigma” input row on the same sheet. A2: cost of sales line (H3). A3: the sheet contains no liquidity assumption; the value used is the previous default from the project instructions. A4: headcount line with fixed values and no random draw, hence σ = 0. △ Planning letter FY2025–2027: employees 19,270 / 18,886 / 18,509 (around −2% each year) instead of −2% / −1% / 0%; liquidity €300m / €380m / €480m (inconsistent with actual 2024 of €1,098m). The sheet prevails. △ Within the sheet, the plan grows cost of sales with the largest segment’s growth rather than with its own line, and in 2026 all three segments grow at that segment’s rate; planned revenue therefore rises by 7.3% in 2026 instead of the 6.0% used here.',
+    'prg-hj-fn':'¹ Includes a one-off gain of €377m from the sale of a business; without it, €11m (derived). ² Average for the first half (prior year: 18,974). ³ Rounded figure without a reporting date, from the company description in the Q3 2026 financial information. Costs = revenue − EBIT (derived).',
+    'prg-h7':'<strong>Sales of businesses in 2026.</strong> In 2026 the company sold two businesses. This lowers revenue (for the fourth quarter of 2026 the company expects around €75m less than in the prior-year quarter as a result) and brings one-off disposal gains into EBIT (nine months: €377m). The model does not capture such structural breaks.',
+    'prg-h8':'<strong>Random values in the planning sheet.</strong> Columns S–V are averages of 1,000 random draws that Excel redraws at every recalculation. The values used are those saved in the file; after a recalculation they shift by a few tenths of a percentage point.',
+    'prgx-a1s':'Sheet: three segment lines, weighted (derived)',
+    'prgx-a2s':'Sheet: cost of sales line',
+    'prgx-a3s':'not in the sheet: previous default',
+    'prgx-a4s':'Sheet: headcount line, σ = 0',
+    'prgx-mu':'μ in %',
+    'prgx-sig':'σ in %',
+    'prgx-y28':'2028 (= 2027)',
+    'prgx-m26':'Model 2026 (full year)',
+    'prgx-ytd':'Actual, intra-year (unaudited)',
+    'prgx-ytd-h1':'H1 2026',
+    'prgx-ytd-9m':'9 months 2026',
+    'prgx-ytd-py':'9 months 2025',
+    'prgx-chg9':'Change, 9 months',
+    'prgx-Kd':'Costs (revenue − EBIT)',
+    'prgx-Ls':'Liquidity (reporting date)',
+    'prgx-unit-p2':'employees',
+    'prgx-avg':'avg.',
+    'prgx-approx':'approx.',
+    'upd-d3':'29 Nov 2026',
+    'upd-a13':'Sources',
+    'upd-c13':'Company investor relations page checked on 29 Nov 2026. New since the previous version: Q3 2026 financial information (13 Nov 2026); the 2026 half-year report and the 2025 annual report are now evaluated in full. Title and content of all three documents match. Two entries on the IR page link to the wrong files (Q1 2026 script → Q1 2025 script; one “Q3 2026 script” entry → Q2 2026 script); they were not used.',
+    'upd-a14':'Balance sheet, P&amp;L, cash flow',
+    'upd-c14':'The 2025 column reconciled with the audited consolidated financial statements in the 2025 annual report (previous source: Q4 2025 financial information, now only a cross-check source under the project instructions). All 2025 figures and the 2024 comparative column agree line by line; no figure changed. The footnotes now cite the annual report as source.',
+    'upd-a15':'ESG',
+    'upd-c15':'Added the 2025 column from the 2025 sustainability report: Scope 1 54,900 t, Scope 2 market-based 199,800 t and location-based 285,500 t CO₂e, water withdrawal 3,979 thousand m³, waste 11,000 t, recycling share 59% (derived), LTIFR 1.61, severity rate 21.4. Corrected: net emissions 2025 from 166,200 to 168,000 t and energy consumption from 751,100 to 757,800 MWh (previously per the investor presentation). Net emissions 2024 (173,100 t) confirmed. New basis of the accident rates marked ¹; training hours 2025 not reported (“—”).',
+    'upd-a16':'Forecast',
+    'upd-c16':'Period extended to 2025–2028 (base year 2024, 2025 as backtest). Assumptions A1–A4 per year from the planning sheet “GuV mit Planung 2025–2027” (columns S–V), 2028 = 2027: A1 derived from three segment lines, A2 cost of sales line, A4 headcount line (σ = 0); σ from the simulation’s input row. A3 liquidity is not in the sheet and keeps the previous default. Assumptions editable per year, forecast table in two parts, factors up to 2028.',
+    'upd-a17':'Forecast',
+    'upd-c17':'Backtest 2025 against the 2025 annual report. 2026 compared with the first half and the nine months per the Q3 2026 financial information, marked as intra-year and unaudited (nine-month EBIT including a €377m disposal gain). “Assumptions to challenge” revised and extended by H7 (sales of businesses in 2026, structural break) and H8 (random values in the planning sheet); contradictions in the planning letter and formula inconsistencies in the sheet marked △.',
     'ft-disc':'All data without guarantee. Not investment advice.',
     'ft-copy':'© 2025–2026 Manfred Stückler'
   },
@@ -2168,8 +2235,8 @@ const T = {
     'p24t':'TOTAL DU BILAN',
     'bc1':'Total du bilan (M€)','bc2':'Capitaux propres et dettes (M€)',
     'bc3':'Actifs courants et non courants (M€)','bc4':'Ratio de fonds propres (%)',
-    'bilanz-fn1':'Note : 2025 selon le bilan consolidé de l’information financière du 4e trimestre 2025 ; totaux et postes principaux concordent avec le bilan condensé du rapport de gestion du rapport annuel 2025, et la colonne comparative 2024 concorde ligne à ligne avec cette page. △ Autres actifs financiers non courants 2021 : 187 M€ selon le rapport annuel, 147 M€ dans les données détaillées du fichier maître. Tous les autres postes : OK.',
-    'bilanz-fn2':'Note : △ Les capitaux propres 2021 figurent pour 315 M€ dans le fichier maître ; selon le rapport annuel 2021 et la somme arithmétique, ils s’élèvent à 3 150 M€. Le rapport annuel fait foi. 2025 : selon l’information financière du 4e trimestre 2025, les flux de trésorerie comprennent une entrée exceptionnelle liée au changement de fiduciaire des retraites (IAS 19) ; la même année, les avantages du personnel sont passés de 150 à 513 M€.',
+    'bilanz-fn1':'Note : 2025 selon le bilan consolidé du rapport annuel 2025 ; rapprochement avec l’information financière du 4e trimestre 2025 : tous les postes identiques (OK). La colonne comparative 2024 du rapport annuel 2025 concorde ligne à ligne avec cette page. △ Autres actifs financiers non courants 2021 : 187 M€ selon le rapport annuel, 147 M€ dans les données détaillées du fichier maître. Tous les autres postes : OK.',
+    'bilanz-fn2':'Note : △ Les capitaux propres 2021 figurent pour 315 M€ dans le fichier maître ; selon le rapport annuel 2021 et la somme arithmétique, ils s’élèvent à 3 150 M€. Le rapport annuel fait foi. 2025 : selon le rapport annuel 2025, les flux de trésorerie comprennent une entrée exceptionnelle liée au changement de fiduciaire des retraites (IAS 19) ; la même année, les avantages du personnel sont passés de 150 à 513 M€.',
     'guv-title':'Compte de Résultat','guv-sub':'C&amp;R consolidé IFRS · M€ · 2021–2025',
     'guv-disc-lbl':'Source :','guv-disc-txt':'États financiers IFRS 2021–2025. Rapprochés du fichier maître. Tolérance ≤ 5 %.',
     'gtab-table':'Tableau','gtab-chart':'Graphiques',
@@ -2203,7 +2270,7 @@ const T = {
     'cf11t':'Flux de trésorerie de financement',
     'cf12t':'FLUX NET (FCO + FCI + FLUX DE FINANCEMENT)',
     'cfc1':'Vue d\'ensemble des flux (M€)','cfc2':'Trésorerie &amp; équivalents (M€)','cfc3':'FCO vs. Capex (M€)','cfc4':'Pairs : FCO 2024 (M€)',
-    'cf-fn':'Sources : tableaux des flux de trésorerie des rapports annuels 2021 (2021), 2023 (2022), 2024 (2023 reclassé, 2024) et 2025 (information financière du 4e trimestre 2025 ; colonne comparative 2024 identique à cette page). ¹ Ancienne présentation : les intérêts payés figurent dans le flux de financement en 2021–2022 et dans le flux opérationnel à partir de 2023 (2023 à l’origine : FCO 674, flux de financement 245). OK amortissements : concordance avec le fichier maître (2022–2024). △ Flux de financement : le fichier maître indique pour 2023 la valeur d’origine de 245 M€. △ Flux net : diffère de la variation de la trésorerie au bilan (contrôle selon 3.3) ; la différence figure à la ligne « Effets de change et autres ». « Calculé » = différence par rapport au total correspondant. En 2025, les autres flux d’investissement comprennent une entrée exceptionnelle de 391 M€ liée à la cession d’actifs financiers (changement de fiduciaire des retraites, IAS 19) et des subventions d’investissement de 83 M€. Solde d’ouverture 2021 : 1 597 M€ (31.12.2020).',
+    'cf-fn':'Sources : tableaux des flux de trésorerie des rapports annuels 2021 (2021), 2023 (2022), 2024 (2023 reclassé, 2024) et 2025 (2025 ; colonne comparative 2024 identique à cette page ; rapprochement avec l’information financière du 4e trimestre 2025 : OK). ¹ Ancienne présentation : les intérêts payés figurent dans le flux de financement en 2021–2022 et dans le flux opérationnel à partir de 2023 (2023 à l’origine : FCO 674, flux de financement 245). OK amortissements : concordance avec le fichier maître (2022–2024). △ Flux de financement : le fichier maître indique pour 2023 la valeur d’origine de 245 M€. △ Flux net : diffère de la variation de la trésorerie au bilan (contrôle selon 3.3) ; la différence figure à la ligne « Effets de change et autres ». « Calculé » = différence par rapport au total correspondant. En 2025, les autres flux d’investissement comprennent une entrée exceptionnelle de 391 M€ liée à la cession d’actifs financiers (changement de fiduciaire des retraites, IAS 19) et des subventions d’investissement de 83 M€. Solde d’ouverture 2021 : 1 597 M€ (31.12.2020).',
     'nav-esg':'ESG',
     'cvy1':'Carinthie',
     'cvy2':'Études',
@@ -2242,7 +2309,7 @@ const T = {
     'e12':'Taux de fréquence des accidents avec arrêt (LTIFR)',
     'e13':'Taux de gravité des accidents',
     'e14':'Heures de formation par salarié (moy.)',
-    'esg-fn':'Note : 2021–2024 selon le rapport de durabilité 2024 ; OK = concordance avec le fichier maître (2022–2024). 2025 : émissions nettes, consommation d’énergie et part d’électricité renouvelable selon la présentation ESG aux investisseurs (août 2026) relative au rapport de durabilité 2025 ; effectifs selon le rapport de gestion 2025. ² La présentation indique pour 2024 des émissions nettes de 176 000 t CO₂e au lieu de 173 100 t (écart de 1,7 % – OK ; valeur de l’exercice précédent apparemment recalculée). « … » = valeur manquante : chiffre 2025 pas encore repris, car les tableaux d’indicateurs du rapport de durabilité 2025 ne figurent pas dans le texte lisible. « — » = non publié. △ Part d’électricité renouvelable : le fichier maître désigne cette valeur comme « part d’énergies renouvelables » ; rapportée à la consommation totale d’énergie, la part s’élevait à 50 % en 2024. Codes ESRS : E1-5 énergie, E1-6 gaz à effet de serre, E3-4 eau, E5-5 déchets, S1-6 effectifs, S1-13 formation, S1-14 santé et sécurité. Les indicateurs de gouvernance et les notations ESG ne sont pas inclus, car ils ne sont pas entièrement étayés par les documents.',
+    'esg-fn':'Note : 2021–2024 selon le rapport de durabilité 2024 (synthèses sur cinq ans), 2025 selon le rapport de durabilité du rapport annuel 2025 (indicateurs ESRS) ; OK = concordance avec le fichier maître (2022–2024). Le rapport 2025 confirme pour 2024 les émissions de scope 1, de scope 2 et les émissions nettes de 173 100 t CO₂e ; la présentation ESG aux investisseurs (août 2026) indiquait 176 000 t. Ses valeurs 2025 (nettes 166 200 t, énergie 751 100 MWh) s’écartent du rapport de 1,1 % et de 0,9 % – OK ; le rapport fait foi. ¹ Taux d’accidents pour 200 000 heures travaillées jusqu’en 2024 et pour 1 000 000 d’heures travaillées à partir de 2025 ; sur l’ancienne base, 2025 correspondrait à un LTIFR de 0,32 et à un taux de gravité de 4,3 (calculé). ² Calculé : déchets recyclés 6 500 t ÷ déchets totaux 11 000 t. « — » = non publié (le rapport 2025 n’indique pas les heures de formation). △ Part d’électricité renouvelable : le fichier maître désigne cette valeur comme « part d’énergies renouvelables » ; rapportée à la consommation totale d’énergie, la part s’élevait à 50 % en 2024 et à 51 % en 2025. Codes ESRS : E1-5 énergie, E1-6 gaz à effet de serre, E3-4 eau, E5-5 déchets, S1-6 effectifs, S1-13 formation, S1-14 santé et sécurité. Les indicateurs de gouvernance et les notations ESG ne sont pas inclus, car ils ne sont pas entièrement étayés par les documents.',
     'esgc1':'Émissions nettes de GES scope 1 + 2 (t CO₂e)',
     'esgc2':'Consommation d’énergie (MWh)',
     'cl-rev':'Chiffre d’affaires',
@@ -2274,26 +2341,26 @@ const T = {
     'cl-ghg':'GES nets scope 1 + 2',
     'cl-energy':'Consommation d’énergie',
     'prg-intro-h':'De quoi s’agit-il ?',
-    'prg-intro':'À partir de 2024, cette page regarde deux ans en avant. Personne ne connaît l’avenir avec précision – l’ordinateur calcule donc 10 000 trajectoires possibles, un peu comme si l’on lançait un dé 10 000 fois. On obtient ainsi une valeur médiane (scénario de base) ainsi qu’un cas défavorable et un cas favorable. Plus bas, on voit comment les chiffres réels désormais connus pour 2025 et le premier semestre 2026 s’y comparent.',
-    'prg-lbl-ist':'Comparaison avec les chiffres réels : exercice 2025',
-    'prg-ist-note':'Chiffres réels selon le rapport annuel 2025 (M€, effectifs au 31.12). Les valeurs du modèle proviennent en direct de la simulation ci-dessus et varient avec les hypothèses. Coûts 2025 = chiffre d’affaires − EBIT (R4).',
+    'prg-intro':'À partir de 2024, cette page regarde quatre ans en avant, jusqu’en 2028. Personne ne connaît l’avenir avec précision – l’ordinateur calcule donc 10 000 trajectoires possibles, un peu comme si l’on lançait un dé 10 000 fois. On obtient ainsi une valeur médiane (scénario de base) ainsi qu’un cas défavorable et un cas favorable. Les hypothèses proviennent du tableau de planification du projet. L’année 2025 est déjà écoulée : elle sert de test pour vérifier si le modèle aurait vu juste. Pour 2026, la page montre comment les chiffres connus jusqu’à fin septembre s’y comparent.',
+    'prg-lbl-ist':'Test rétrospectif : modèle 2025 face au réel selon le rapport annuel 2025',
+    'prg-ist-note':'L’exercice 2025 est clos. La comparaison montre si le modèle, parti de 2024, aurait vu juste. Chiffres réels selon le rapport annuel 2025 (M€, effectifs au 31.12). Les valeurs du modèle proviennent en direct de la simulation ci-dessus et varient avec les hypothèses. Coûts 2025 = chiffre d’affaires − EBIT (R4).',
     // prognose
     'nav-prognose':'Prévisions',
-    'prg-title':'Prévisions 2025–2026',
+    'prg-title':'Prévisions 2025–2028',
     'prg-sub':'Simulation Monte-Carlo · 10 000 tirages · Année de base 2024 · Chiffres en M€',
     'prg-disc-lbl':'Méthode :',
-    'prg-disc-txt':'Calcul modélisé à partir des valeurs de départ 2024 issues du compte de résultat et du bilan de cette plateforme. Chaque ligne repose sur une hypothèse nommée (A1–A4) et une étape de calcul (R1–R7). Pas de conseil en investissement.',
+    'prg-disc-txt':'Calcul modélisé à partir des valeurs de départ 2024 issues du compte de résultat et du bilan de cette plateforme et des hypothèses de la feuille de planification « GuV mit Planung 2025–2027 » (compte de résultat prévisionnel). Chaque ligne repose sur une hypothèse nommée (A1–A4) et une étape de calcul (R1–R7). Ni prévision de l’entreprise, ni conseil en investissement.',
     'prg-lbl-start':'Valeurs de départ 2024',
     'prg-lbl-assump':'Hypothèses',
-    'prg-assump-note':'Tendance μ et volatilité σ annuelles. Toute modification relance immédiatement la simulation.',
+    'prg-assump-note':'Tendance μ (croissance moyenne par an) et volatilité σ (fluctuation typique autour de cette moyenne), année par année. Valeurs par défaut issues de la feuille de planification « GuV mit Planung 2025–2027 » du fichier maître ; 2028 reprend les valeurs de 2027. Toute modification relance immédiatement la simulation.',
     'prg-reset':'Rétablir les hypothèses initiales',
     'prg-lbl-prog':'Prévisions par période',
     'prg-prog-note':'Sous chaque valeur figure son calcul. Les codes sous chaque poste indiquent l’hypothèse (A) et l’étape de calcul (R) sur lesquelles repose la ligne.',
     'prg-lbl-fak':'Facteurs simulés',
     'prg-fak-note':'Facteur = valeur de l’année ÷ valeur de départ 2024. Les facteurs ne dépendent que des hypothèses A1–A4. Chaque valeur prévue = valeur de départ × facteur.',
     'prg-rw-h':'Étapes de calcul',
-    'prg-r1':'Croissance par année et par tirage : <code>g = μ + σ × Z</code>, Z étant un nombre aléatoire de loi normale centrée réduite. Chaque grandeur et chaque année reçoit son propre Z.',
-    'prg-r2':'<code>Facteur 2025 = 1 + g<sub>2025</sub></code> ; <code>Facteur 2026 = Facteur 2025 × (1 + g<sub>2026</sub>)</code>.',
+    'prg-r1':'Croissance par année et par tirage : <code>g = μ + σ × Z</code>, Z étant un nombre aléatoire suivant une loi normale centrée réduite. μ et σ s’appliquent année par année selon le tableau des hypothèses ; chaque grandeur et chaque année reçoit son propre Z.',
+    'prg-r2':'<code>Facteur 2025 = 1 + g<sub>2025</sub></code> ; ensuite <code>Facteur t = Facteur t−1 × (1 + g<sub>t</sub>)</code> pour 2026, 2027 et 2028.',
     'prg-r3':'<code>Valeur = valeur de départ 2024 × facteur</code>. Le facteur affiché, arrondi à quatre décimales, est celui utilisé : chaque cellule peut être recalculée à la main.',
     'prg-r4':'<code>Coûts 2024 = chiffre d’affaires 2024 − EBIT 2024</code>. Les coûts couvrent donc toutes les charges opérationnelles jusqu’à l’EBIT.',
     'prg-r5':'<code>EBIT par tirage = chiffre d’affaires par tirage − coûts par tirage</code>. Le scénario d’EBIT est le centile de ces 10 000 résultats.',
@@ -2302,11 +2369,11 @@ const T = {
     'prg-hf-h':'Hypothèses à remettre en question',
     'prg-h1':'<strong>Périmètre des coûts.</strong> Coûts = chiffre d’affaires − EBIT. Une définition plus étroite modifie les lignes des coûts et de l’EBIT.',
     'prg-h2':'<strong>Indépendance.</strong> Chiffre d’affaires et coûts varient indépendamment. S’ils évoluent en partie ensemble, la fourchette d’EBIT se resserre nettement.',
-    'prg-h3':'<strong>Volatilité des coûts de 20 %.</strong> Deux fois celle du chiffre d’affaires ; la base de coûts dépassant le chiffre d’affaires, elle détermine presque à elle seule la fourchette d’EBIT.',
-    'prg-h4':'<strong>Liquidité sans lien avec le résultat.</strong> Elle progresse de 1 % en moyenne alors que l’EBIT 2024 s’élève à −547 M€. En réalité, elle est tombée à 511 M€ au 30.06.2025, puis remontée à 1 483 M€ au 31.12.2025 grâce à des entrées exceptionnelles – des sauts que le modèle ne reproduit pas.',
-    'prg-h5':'<strong>Effectifs.</strong> Une variation de ±20 % par an est élevée pour un effectif, et les effectifs n’influent pas sur les coûts. Un effectif plus élevé (P90) est ici considéré comme optimiste.',
-    'prg-h6':'<strong>Année de base 2024.</strong> Les comptes consolidés 2025 sont désormais disponibles. L’année de base reste 2024 pour l’instant, afin de confronter le modèle au réel 2025 (tableau ci-dessus). Une nouvelle prévision prendrait 2025 pour base et couvrirait 2026–2027.',
-    'prg-fn':'Note : Effectifs = salariés au 31.12.2024 selon le rapport annuel (valeur de clôture ; moyenne annuelle 19 577 équivalents temps plein). EBIT 2024 selon le rapport annuel : −547 M€ (fichier maître −549 M€, somme de postes arrondis ; écart 0,4 % – OK). Chiffres réels 2025 selon le rapport annuel 2025, premier semestre 2026 selon le rapport semestriel non audité. Calcul modélisé ; ni prévision de l’entreprise, ni conseil en investissement.',
+    'prg-h3':'<strong>Hypothèse de coûts tirée d’une seule ligne.</strong> A2 provient de la ligne de plan du coût des ventes (μ de −2,05 % à −3,96 %, σ de 1,0 % à 3,0 %), mais s’applique ici à l’ensemble des coûts jusqu’à l’EBIT – y compris la charge exceptionnelle de 576 M€ liée à un projet de développement arrêté en 2024. Les coûts du modèle pour 2025 dépassent donc largement le réel. Avec un σ de seulement 1 à 3 %, c’est désormais le chiffre d’affaires qui détermine la fourchette d’EBIT.',
+    'prg-h4':'<strong>Liquidité sans lien avec le résultat ni valeur de plan.</strong> La feuille de planification ne contient aucune hypothèse de liquidité ; A3 conserve l’hypothèse précédente (+1 % / 10 %). En réalité, la liquidité varie par à-coups au gré des émissions obligataires, des remboursements et des produits de cession : 511 M€ (30.06.2025), 1 483 M€ (31.12.2025), 994 M€ (30.06.2026), 1 392 M€ (30.09.2026). Le modèle ne reproduit pas de tels sauts.',
+    'prg-h5':'<strong>Effectifs.</strong> La feuille de planification fixe des valeurs (−2 % / −1 % / 0 %) sans fluctuation ; les trois scénarios sont donc identiques. Elle qualifie la ligne de moyenne, alors que la valeur de départ de 19 665 correspond à l’effectif au 31.12.2024 (moyenne annuelle : 19 577 équivalents temps plein). Un effectif plus élevé (P90) est ici considéré comme optimiste ; les effectifs n’influent pas sur les coûts.',
+    'prg-h6':'<strong>Année de base 2024.</strong> Le modèle part délibérément de 2024, bien que le réel 2025 soit connu : 2025 sert ainsi de test rétrospectif (tableau ci-dessus). Les hypothèses s’appliquent telles quelles à 2025–2028 ; la feuille ne planifie que jusqu’en 2027, et 2028 reprend les valeurs de 2027.',
+    'prg-fn':'Note : Effectifs = salariés au 31.12.2024 selon le rapport annuel (valeur de clôture ; moyenne annuelle 19 577 équivalents temps plein). EBIT 2024 selon le rapport annuel : −547 M€ (confirmé par la colonne comparative du rapport annuel 2025 ; fichier maître −549 M€, somme de postes arrondis, écart 0,4 % – OK). Réel 2025 selon le rapport annuel 2025 (rapprochement avec le communiqué ad hoc sur l’exercice 2025 : OK). 2026 : rapport semestriel 2026 et information financière du 3e trimestre 2026, tous deux non audités. Calcul modélisé ; ni prévision de l’entreprise, ni conseil en investissement.',
     'prgx-pos':'Poste',
     'prgx-val':'Valeur 2024',
     'prgx-src':'Source / calcul',
@@ -2316,8 +2383,6 @@ const T = {
     'prgx-opt':'Optimiste',
     'prgx-nr':'N°',
     'prgx-assump':'Hypothèse',
-    'prgx-trend':'Tendance μ',
-    'prgx-vol':'Volatilité σ',
     'prgx-U':'Chiffre d’affaires',
     'prgx-K':'Coûts',
     'prgx-E':'EBIT',
@@ -2326,10 +2391,10 @@ const T = {
     'prgx-unit-m':'M€',
     'prgx-unit-p':'salariés, 31.12',
     'prgx-derived':'dérivé',
-    'prgx-a1':'Chiffre d’affaires en hausse',
-    'prgx-a2':'Coûts en légère baisse',
-    'prgx-a3':'Liquidité en légère hausse',
-    'prgx-a4':'Effectifs en baisse',
+    'prgx-a1':'Chiffre d’affaires',
+    'prgx-a2':'Coûts',
+    'prgx-a3':'Liquidité',
+    'prgx-a4':'Effectifs',
     'prgx-srcU':'C&amp;R · chiffre d’affaires',
     'prgx-srcE':'C&amp;R · EBIT selon le rapport annuel 2024',
     'prgx-srcK':'R4 · chiffre d’affaires − EBIT',
@@ -2385,10 +2450,10 @@ const T = {
     // --- Update 05.11.2026: Testversion ESG und Prognose ---
     'upd-d2':'05.11.2026',
     'upd-a12':'ESG, Prévisions',
-    'upd-c12':'Les deux pages sont signalées comme version de test, appelée à être révisée : étiquette rouge « Version de test · en cours de révision » dans l’en-tête et bandeau d’avertissement en haut de page, dans les trois langues. Chiffres, tableaux, graphiques et calculs inchangés.',
+    'upd-c12':'Les deux pages sont signalées comme version de test, appelée à être révisée : étiquette rouge « Version de test · en cours de révision » dans l’en-tête et bandeau d’avertissement en haut de page, dans les trois langues. Chiffres, tableaux, graphiques et calculs inchangés.',
     'tv-badge':'Version de test · en cours de révision',
-    'esg-tv':'<strong>Version de test :</strong> cette page n’est pas encore achevée et fait l’objet d’une révision. Les indicateurs, les explications et la présentation peuvent encore évoluer. Les valeurs manquantes figurent dans le tableau sous forme d’espaces réservés « … ».',
-    'prg-tv':'<strong>Version de test :</strong> cette page n’est pas encore achevée et fait l’objet d’une révision. Les hypothèses, la méthode de calcul et la présentation peuvent encore évoluer. Les chiffres résultent d’un calcul de modèle – il ne s’agit ni d’une prévision de l’entreprise ni d’un conseil en investissement.',
+    'esg-tv':'<strong>Version de test :</strong> cette page n’est pas encore achevée et fait l’objet d’une révision. Les indicateurs, les explications et la présentation peuvent encore évoluer. Les valeurs manquantes figurent dans le tableau sous forme d’espaces réservés « … ».',
+    'prg-tv':'<strong>Version de test :</strong> cette page n’est pas encore achevée et fait l’objet d’une révision. Les hypothèses, la méthode de calcul et la présentation peuvent encore évoluer. Les chiffres résultent d’un calcul de modèle – il ne s’agit ni d’une prévision de l’entreprise ni d’un conseil en investissement.',
     'ps1-v':'−34 %',
     'ps2-v':'−2,2 Md €',
     'ps3-v':'+237',
@@ -2404,22 +2469,15 @@ const T = {
     'guv-intro':'Le compte de résultat montre ce qui est entré et sorti au cours de l’année. En haut figure le chiffre d’affaires – l’argent reçu pour les biens et services vendus. Les coûts en sont déduits étape par étape : d’abord le coût de fabrication, puis la recherche, la vente et l’administration. Ce qui reste s’appelle l’EBIT (résultat avant intérêts et impôts). Après intérêts et impôts reste le résultat net ; s’il est négatif, l’entreprise a subi une perte.',
     'cf-intro-h':'Que montre le tableau des flux de trésorerie ?',
     'cf-intro':'Le tableau des flux de trésorerie montre combien d’argent réel est entré en caisse et à quoi il a servi. Un bénéfice comptable n’est pas de l’argent en banque : les amortissements – la perte de valeur comptable des machines et des bâtiments – réduisent par exemple le résultat, sans rien coûter la même année. Le tableau distingue trois sources : l’activité courante (flux opérationnel), les investissements (par exemple en machines) et le financement (prêts et obligations, par exemple). Le flux de trésorerie disponible est l’argent qui reste après les investissements.',
-    'prg-lbl-hj':'Chiffres réels du premier semestre 2026',
-    'prg-hj-note':'Source : rapport semestriel 2026 (non audité), M€. Le modèle ne calcule pas de valeurs semestrielles.',
+    'prg-lbl-hj':'Comparaison 2026 avec les chiffres réels infra-annuels (au 30.09.2026)',
+    'prg-hj-note':'Infra-annuels et non audités : premier semestre selon le rapport semestriel 2026, neuf mois selon l’information financière du 3e trimestre 2026 (13.11.2026). Le chiffre d’affaires, les coûts et l’EBIT se cumulent au fil de l’année et sont donc inférieurs aux valeurs annuelles du modèle. La liquidité est une valeur à une date de clôture (30.06.2026, 30.09.2026, exercice précédent 30.09.2025) et directement comparable.',
     'prgx-ist25':'Réel 2025',
     'prgx-assess':'Appréciation',
     'prgx-below':'moins bon que le cas pessimiste',
     'prgx-lo':'entre pessimiste et base',
     'prgx-hi':'entre base et optimiste',
     'prgx-above':'meilleur que le cas optimiste',
-    'prgx-h1now':'S1 2026',
-    'prgx-h1cmp':'Comparaison',
     'prgx-chg':'Variation',
-    'prgx-h1-U':'Chiffre d’affaires',
-    'prgx-h1-E':'EBIT',
-    'prgx-h1-L':'Liquidité (30.06.2026)',
-    'prgx-h1-v25':'S1 2025',
-    'prgx-h1-vL':'31.12.2025',
     'ak-title':'Cours d’accent',
     'ak-sub':'Comprendre le carinthien – pour les locaux et les audacieux',
     'ak-intro':'Bienvenue dans le quiz interactif sur le dialecte carinthien ! En Carinthien de naissance, je le sais : le carinthien ne s’apprend pas – on naît avec, ou l’on se bat. Testez vos connaissances. Bonne chance – ou, comme on dit en Carinthie : <em>« Hoits eich ! »</em>',
@@ -2431,6 +2489,40 @@ const T = {
     'ak-col1':'Carinthien',
     'ak-col2':'Allemand standard',
     'ak-backbtn':'← Retour',
+    // --- Update 29.11.2026 ---
+    'prg-assump-src':'A1 calculée : la feuille planifie le chiffre d’affaires en trois segments. μ = somme des μ de segment × part du chiffre d’affaires 2024 (42,2 % / 28,6 % / 29,2 % de 3 429 M€) ; σ = racine carrée de la somme des (part × σ de segment)², car la feuille tire les segments de manière indépendante. Les valeurs σ ne figurent pas dans les colonnes S–V, mais dans la ligne de saisie « Sigma » de la simulation, sur la même feuille. A2 : ligne coût des ventes (H3). A3 : la feuille ne contient aucune hypothèse de liquidité ; la valeur retenue est l’hypothèse précédente des instructions du projet. A4 : ligne effectifs, avec des valeurs fixes sans tirage aléatoire, d’où σ = 0. △ Lettre de planification FY2025–2027 : effectifs de 19 270 / 18 886 / 18 509 (environ −2 % par an) au lieu de −2 % / −1 % / 0 % ; liquidité de 300 / 380 / 480 M€ (incompatible avec le réel 2024 de 1 098 M€). La feuille fait foi. △ Dans la feuille, le plan fait évoluer le coût des ventes au rythme du plus grand segment au lieu de sa propre ligne, et en 2026 les trois segments croissent au rythme de ce dernier ; le chiffre d’affaires planifié progresse donc de 7,3 % en 2026 au lieu des 6,0 % retenus ici.',
+    'prg-hj-fn':'¹ Comprend une plus-value exceptionnelle de 377 M€ issue de la cession d’une activité ; sans elle, 11 M€ (calculé). ² Moyenne du premier semestre (exercice précédent : 18 974). ³ Chiffre arrondi sans date de référence, tiré de la présentation de l’entreprise dans l’information financière du 3e trimestre 2026. Coûts = chiffre d’affaires − EBIT (calculé).',
+    'prg-h7':'<strong>Cessions d’activités en 2026.</strong> En 2026, l’entreprise a cédé deux activités. Cela réduit le chiffre d’affaires (pour le 4e trimestre 2026, l’entreprise en attend environ 75 M€ de moins qu’au trimestre correspondant de l’exercice précédent) et apporte des plus-values exceptionnelles dans l’EBIT (neuf mois : 377 M€). Le modèle ne reproduit pas de telles ruptures structurelles.',
+    'prg-h8':'<strong>Valeurs aléatoires dans la feuille de planification.</strong> Les colonnes S–V sont des moyennes de 1 000 tirages aléatoires qu’Excel renouvelle à chaque recalcul. Les valeurs retenues sont celles enregistrées dans le fichier ; après un recalcul, elles varient de quelques dixièmes de point de pourcentage.',
+    'prgx-a1s':'Feuille : trois lignes de segment, pondérées (calculé)',
+    'prgx-a2s':'Feuille : ligne coût des ventes',
+    'prgx-a3s':'absente de la feuille : hypothèse précédente',
+    'prgx-a4s':'Feuille : ligne effectifs, σ = 0',
+    'prgx-mu':'μ en %',
+    'prgx-sig':'σ en %',
+    'prgx-y28':'2028 (= 2027)',
+    'prgx-m26':'Modèle 2026 (exercice complet)',
+    'prgx-ytd':'Réel infra-annuel (non audité)',
+    'prgx-ytd-h1':'S1 2026',
+    'prgx-ytd-9m':'9 mois 2026',
+    'prgx-ytd-py':'9 mois 2025',
+    'prgx-chg9':'Variation sur 9 mois',
+    'prgx-Kd':'Coûts (CA − EBIT)',
+    'prgx-Ls':'Liquidité (date de clôture)',
+    'prgx-unit-p2':'salariés',
+    'prgx-avg':'moy.',
+    'prgx-approx':'env.',
+    'upd-d3':'29.11.2026',
+    'upd-a13':'Sources',
+    'upd-c13':'Page relations investisseurs de l’entreprise vérifiée le 29.11.2026. Nouveau depuis la version précédente : information financière du 3e trimestre 2026 (13.11.2026) ; le rapport semestriel 2026 et le rapport annuel 2025 sont désormais exploités dans leur intégralité. Le titre et le contenu des trois documents concordent. Deux entrées de la page renvoient à de mauvais fichiers (script T1 2026 → script T1 2025 ; une entrée « script T3 2026 » → script T2 2026) ; elles n’ont pas été utilisées.',
+    'upd-a14':'Bilan, C&amp;R, flux de trésorerie',
+    'upd-c14':'Colonne 2025 rapprochée des comptes consolidés audités du rapport annuel 2025 (source précédente : information financière du 4e trimestre 2025, désormais simple source de rapprochement selon les instructions du projet). Tous les chiffres 2025 et la colonne comparative 2024 concordent ligne à ligne ; aucun chiffre modifié. Les notes citent désormais le rapport annuel comme source.',
+    'upd-a15':'ESG',
+    'upd-c15':'Colonne 2025 complétée à partir du rapport de durabilité 2025 : scope 1 54 900 t, scope 2 basé sur le marché 199 800 t et basé sur la localisation 285 500 t CO₂e, prélèvements d’eau 3 979 milliers de m³, déchets 11 000 t, part recyclée 59 % (calculé), LTIFR 1,61, taux de gravité 21,4. Corrigé : émissions nettes 2025 de 166 200 à 168 000 t et consommation d’énergie de 751 100 à 757 800 MWh (auparavant selon la présentation aux investisseurs). Émissions nettes 2024 (173 100 t) confirmées. Nouvelle base des taux d’accidents signalée par ¹ ; heures de formation 2025 non publiées (« — »).',
+    'upd-a16':'Prévisions',
+    'upd-c16':'Période étendue à 2025–2028 (année de base 2024, 2025 comme test rétrospectif). Hypothèses A1–A4 année par année issues de la feuille de planification « GuV mit Planung 2025–2027 » (colonnes S–V), 2028 = 2027 : A1 calculée à partir de trois lignes de segment, A2 ligne coût des ventes, A4 ligne effectifs (σ = 0) ; σ issu de la ligne de saisie de la simulation. A3 liquidité ne figure pas dans la feuille et conserve l’hypothèse précédente. Hypothèses modifiables par année, tableau de prévisions en deux parties, facteurs jusqu’en 2028.',
+    'upd-a17':'Prévisions',
+    'upd-c17':'Test rétrospectif 2025 face au rapport annuel 2025. Comparaison 2026 avec le premier semestre et les neuf mois selon l’information financière du 3e trimestre 2026, signalée comme infra-annuelle et non auditée (EBIT sur neuf mois incluant une plus-value de cession de 377 M€). « Hypothèses à remettre en question » révisées et complétées par H7 (cessions d’activités en 2026, rupture structurelle) et H8 (valeurs aléatoires dans la feuille de planification) ; contradictions de la lettre de planification et incohérences de formules de la feuille signalées par △.',
     'ft-disc':'Toutes les données sans garantie. Pas de conseil en investissement.',
     'ft-copy':'© 2025–2026 Manfred Stückler'
   }
@@ -2643,19 +2735,32 @@ function buildAkzentDict() {
 </script>
 <script>
 // ============================================================
-// PROGNOSE 2025–2026 · Monte-Carlo-Simulation
-// Startwerte aus D (G&V, Bilanz) · Texte aus T (DE/EN/FR)
+// PROGNOSE 2025–2028 · Monte-Carlo-Simulation
+// Startwerte aus D (G&V, Bilanz) · Annahmen je Jahr aus dem Planungsblatt „GuV mit Planung 2025 - 2027“ (Mastersheet), 2028 = 2027
+// Texte aus T (DE/EN/FR)
 // ============================================================
 (function(){
   'use strict';
-  const N = 10000, SEED = 20241231, PY = ['2025','2026'];
-  const DEF = {U:{mu:0.02,s:0.10}, K:{mu:-0.005,s:0.20}, L:{mu:0.01,s:0.10}, P:{mu:-0.03,s:0.20}};
+  const N = 10000, SEED = 20241231, PY = ['2025','2026','2027','2028'];
+  // Vorgabewerte je Jahr [2025, 2026, 2027, 2028]; in Prozent auf zwei Stellen gerundet, genau wie angezeigt.
+  // A1 Umsatz: Segmentzeilen T7:V9 (Mittelwerte der Simulation), gewichtet mit den Segmentumsätzen 2024 (1.448 / 981 / 1.000 von 3.429);
+  //            σ = Wurzel der Summe (Anteil × Segment-σ)² mit Segment-σ aus der Eingabezeile „Sigma“ (AA4:AI4) – rechnerisch.
+  // A2 Kosten: Zeile Umsatzkosten T10:V10, σ aus AJ4:AL4.
+  // A3 Liquidität: nicht im Planungsblatt – bisherige Vorgabe der Projektanweisung (+1,0 % / 10,0 %).
+  // A4 Personalbestand: Zeile Beschäftigte T35:V35; im Blatt feste Werte ohne Zufallsziehung, daher σ = 0.
+  const DEF = {
+    U:{mu:[ 0.0441,  0.0600,  0.0735,  0.0735], s:[0.0470, 0.0588, 0.0705, 0.0705]},
+    K:{mu:[-0.0205, -0.0310, -0.0396, -0.0396], s:[0.0100, 0.0220, 0.0300, 0.0300]},
+    L:{mu:[ 0.0100,  0.0100,  0.0100,  0.0100], s:[0.1000, 0.1000, 0.1000, 0.1000]},
+    P:{mu:[-0.0200, -0.0100,  0.0000,  0.0000], s:[0.0000, 0.0000, 0.0000, 0.0000]}
+  };
   const i24 = YEARS.indexOf('2024'), i25 = YEARS.indexOf('2025');
   const S = {U:D.revenue[i24], E:D.ebit[i24], L:D.cash[i24], P:D.headcount[i24]};   // Startwerte 2024 aus D (Mitarbeiter zum 31.12.2024)
   S.K = (S.U != null && S.E != null) ? S.U - S.E : null;          // R4
   const VARS = [{k:'U',a:'A1',dec:1,u:'m'},{k:'K',a:'A2',dec:1,u:'m'},{k:'L',a:'A3',dec:1,u:'m'},{k:'P',a:'A4',dec:0,u:'p'}];
   const PMAP = {U:[.1,.5,.9], K:[.9,.5,.1], E:[.1,.5,.9], L:[.1,.5,.9], P:[.1,.5,.9]};   // [pess, basis, opt] – R6
-  let par = JSON.parse(JSON.stringify(DEF));
+  const clone = o => JSON.parse(JSON.stringify(o));
+  let par = clone(DEF);
   const raw = {}, srt = {};
   let ebit = null;
 
@@ -2667,13 +2772,15 @@ function buildAkzentDict() {
   function simulate(){
     const r = rng32(SEED);
     const nrm = () => { let u=0; while(u===0) u=r(); const v=r(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
-    VARS.forEach(v => { raw[v.k] = {'2025':new Float64Array(N), '2026':new Float64Array(N)}; });
+    VARS.forEach(v => { raw[v.k] = {}; PY.forEach(y => { raw[v.k][y] = new Float64Array(N); }); });
     for (let i=0; i<N; i++) {
       for (const v of VARS) {
-        const m = par[v.k].mu, s = par[v.k].s;
-        const f25 = 1 + m + s*nrm();               // R1, R2
-        const f26 = f25 * (1 + m + s*nrm());       // R2
-        raw[v.k]['2025'][i] = f25; raw[v.k]['2026'][i] = f26;
+        const mu = par[v.k].mu, s = par[v.k].s;
+        let f = 1;
+        for (let j=0; j<PY.length; j++) {
+          f = f * (1 + mu[j] + s[j]*nrm());        // R1, R2: Faktor t = Faktor t−1 × (1 + g_t)
+          raw[v.k][PY[j]][i] = f;
+        }
       }
     }
     VARS.forEach(v => { srt[v.k] = {}; PY.forEach(y => { srt[v.k][y] = Float64Array.from(raw[v.k][y]).sort(); }); });
@@ -2697,6 +2804,7 @@ function buildAkzentDict() {
   const unit = v => v.u === 'm' ? tr('prgx-unit-m') : tr('prgx-unit-p');
   const tags = l => '<span class="prg-tags">'+l.map(t => '<span class="prg-tag">'+t+'</span>').join('')+'</span>';
   const pl   = p => 'P'+Math.round(p*100);
+  const yLab = j => j < 3 ? PY[j] : tr('prgx-y28');
   function cell(val,dec,f,cls,plab){
     return '<td class="'+(cls||'')+'"><span class="prg-cell"><span class="prg-v">'+(plab?'<span class="prg-pl">'+plab+'</span>':'')+(val==null?ph():nf(val,dec))+'</span><span class="prg-f">'+f+'</span></span></td>';
   }
@@ -2719,59 +2827,83 @@ function buildAkzentDict() {
     document.getElementById('prg-start').innerHTML = h + '</tbody>';
   }
 
+  // Annahmentabelle: je Annahme und Jahr ein Eingabefeld für μ und σ (in %)
   function buildAssump(){
-    let h = '';
-    VARS.forEach((v,i) => {
-      h += '<tr><td><span class="prg-tag">'+v.a+'</span></td><td class="prg-l" id="prga-lbl-'+v.k+'"></td>'+
-           '<td><input type="text" inputmode="decimal" class="prg-in" id="prg-mu-'+v.k+'"> %</td>'+
-           '<td><input type="text" inputmode="decimal" class="prg-in" id="prg-s-'+v.k+'"> %</td></tr>';
+    let h = '<thead><tr><th rowspan="2" id="prgh-nr"></th><th rowspan="2" class="prg-l" id="prgh-assump"></th>';
+    PY.forEach((y,j) => { h += '<th colspan="2" class="prg-gs prg-c" id="prgh-y'+j+'"></th>'; });
+    h += '</tr><tr>';
+    PY.forEach(() => { h += '<th class="prg-gs prgh-mu"></th><th class="prgh-sig"></th>'; });
+    h += '</tr></thead><tbody id="prg-assump-body">';
+    VARS.forEach(v => {
+      h += '<tr><td><span class="prg-tag">'+v.a+'</span></td><td class="prg-l"><span class="prg-name" id="prga-lbl-'+v.k+'"></span><span class="prg-unit" id="prga-src-'+v.k+'"></span></td>';
+      PY.forEach((y,j) => {
+        h += '<td class="prg-gs"><input type="text" inputmode="decimal" class="prg-in" id="prg-mu-'+v.k+'-'+j+'"></td>'+
+             '<td><input type="text" inputmode="decimal" class="prg-in" id="prg-s-'+v.k+'-'+j+'"></td>';
+      });
+      h += '</tr>';
     });
-    document.getElementById('prg-assump-body').innerHTML = h;
+    document.getElementById('prg-assump').innerHTML = h + '</tbody>';
     fillAssump();
     document.getElementById('prg-assump-body').addEventListener('input', onAssump);
     document.getElementById('prg-reset').addEventListener('click', () => {
-      par = JSON.parse(JSON.stringify(DEF)); fillAssump();
+      par = clone(DEF); fillAssump();
       document.querySelectorAll('#prg-assump .prg-in').forEach(x => x.classList.remove('invalid'));
       document.getElementById('prg-err').hidden = true;
       simulate(); window.prgRender();
     });
   }
   function fillAssump(){
-    VARS.forEach(v => {
-      document.getElementById('prg-mu-'+v.k).value = nf(par[v.k].mu*100,1);
-      document.getElementById('prg-s-'+v.k).value  = nf(par[v.k].s*100,1);
-    });
+    VARS.forEach(v => PY.forEach((y,j) => {
+      document.getElementById('prg-mu-'+v.k+'-'+j).value = nf(par[v.k].mu[j]*100,2);
+      document.getElementById('prg-s-'+v.k+'-'+j).value  = nf(par[v.k].s[j]*100,2);
+    }));
   }
   function onAssump(){
     let ok = true; const next = {};
     VARS.forEach(v => {
-      const mi = document.getElementById('prg-mu-'+v.k), si = document.getElementById('prg-s-'+v.k);
-      const mu = parseNum(mi.value), s = parseNum(si.value);
-      const mb = (mu===null || isNaN(mu)), sb = (s===null || isNaN(s) || s<0);
-      mi.classList.toggle('invalid', mb); si.classList.toggle('invalid', sb);
-      if (mb || sb) ok = false; else next[v.k] = {mu:mu/100, s:s/100};
+      next[v.k] = {mu:[], s:[]};
+      PY.forEach((y,j) => {
+        const mi = document.getElementById('prg-mu-'+v.k+'-'+j), si = document.getElementById('prg-s-'+v.k+'-'+j);
+        const mu = parseNum(mi.value), s = parseNum(si.value);
+        const mb = (mu===null || isNaN(mu)), sb = (s===null || isNaN(s) || s<0);
+        mi.classList.toggle('invalid', mb); si.classList.toggle('invalid', sb);
+        if (mb || sb) ok = false; else { next[v.k].mu[j] = mu/100; next[v.k].s[j] = s/100; }
+      });
     });
     const err = document.getElementById('prg-err');
     if (!ok) { err.hidden = false; err.textContent = tr('prgx-err'); return; }
     err.hidden = true; par = next; simulate(); window.prgRender();
   }
   function renderAssumpLabels(){
-    VARS.forEach((v,i) => { document.getElementById('prga-lbl-'+v.k).textContent = tr('prgx-a'+(i+1)); });
+    VARS.forEach((v,i) => {
+      const n = i+1;
+      document.getElementById('prga-lbl-'+v.k).innerHTML = tr('prgx-a'+n);
+      document.getElementById('prga-src-'+v.k).innerHTML = tr('prgx-a'+n+'s') + (v.k==='P' ? ' <span class="warn-badge">△</span>' : '');
+      PY.forEach((y,j) => {
+        const base = L(('prgx-a'+n)) + ' ' + y + ' · ';
+        document.getElementById('prg-mu-'+v.k+'-'+j).setAttribute('aria-label', base + tr('prgx-mu'));
+        document.getElementById('prg-s-'+v.k+'-'+j).setAttribute('aria-label', base + tr('prgx-sig'));
+      });
+    });
     document.getElementById('prgh-nr').textContent = tr('prgx-nr');
     document.getElementById('prgh-assump').textContent = tr('prgx-assump');
-    document.getElementById('prgh-trend').textContent = tr('prgx-trend');
-    document.getElementById('prgh-vol').textContent = tr('prgx-vol');
+    PY.forEach((y,j) => { document.getElementById('prgh-y'+j).textContent = yLab(j); });
+    document.querySelectorAll('#prg-assump .prgh-mu').forEach(e => { e.textContent = tr('prgx-mu'); });
+    document.querySelectorAll('#prg-assump .prgh-sig').forEach(e => { e.textContent = tr('prgx-sig'); });
     document.getElementById('prg-meta').textContent = nf(N,0)+' '+tr('prgx-runsmeta')+' '+SEED;
+    const err = document.getElementById('prg-err'); if (!err.hidden) err.textContent = tr('prgx-err');   // Fehlermeldung bei Sprachwechsel mitübersetzen
   }
 
-  function renderProg(){
+  // Prognosetabelle für eine Gruppe von Jahren (Startwert 2024 jeweils vorangestellt)
+  function renderProgTab(id, yrs){
     const sc = '<th class="prg-gs">'+tr('prgx-pess')+'</th><th>'+tr('prgx-base')+'</th><th>'+tr('prgx-opt')+'</th>';
-    let h = '<thead><tr><th rowspan="2">'+tr('prgx-pos')+'</th><th rowspan="2" class="prg-gs">'+tr('prgx-ist')+'</th>'+
-            '<th colspan="3" class="prg-gs prg-c">2025</th><th colspan="3" class="prg-gs prg-c">2026</th></tr><tr>'+sc+sc+'</tr></thead><tbody>';
+    let h = '<thead><tr><th rowspan="2">'+tr('prgx-pos')+'</th><th rowspan="2" class="prg-gs">'+tr('prgx-ist')+'</th>';
+    yrs.forEach(y => { h += '<th colspan="3" class="prg-gs prg-c">'+y+'</th>'; });
+    h += '</tr><tr>'+yrs.map(() => sc).join('')+'</tr></thead><tbody>';
     const startTxt = k => S[k]==null ? '[Start]' : nf(S[k], k==='P'?0:1);
     function fcRow(v, f2024, tg, cls){
       let r = '<tr'+(cls?' class="'+cls+'"':'')+'>'+posCell(tr('prgx-'+v.k), unit(v), tg) + cell(S[v.k], v.dec, f2024, 'prg-gs');
-      PY.forEach(y => PMAP[v.k].forEach((p,i) => {
+      yrs.forEach(y => PMAP[v.k].forEach((p,i) => {
         const F = r4(pct(srt[v.k][y], p));
         r += cell(S[v.k]==null?null:S[v.k]*F, v.dec, startTxt(v.k)+' × '+nf(F,4), (i===0?'prg-gs ':'')+(i===1?'prg-base':''), pl(p));
       }));
@@ -2780,19 +2912,23 @@ function buildAkzentDict() {
     h += fcRow(VARS[0], tr('prgx-start'), ['A1','R3']);
     h += fcRow(VARS[1], (S.U==null?'[U]':nf(S.U,1))+' − ('+nf(S.E,1)+')', ['A2','R3','R4']);
     let e = '<tr class="subtotal">'+posCell(tr('prgx-E'), tr('prgx-unit-m')+' · '+tr('prgx-derived'), ['A1','A2','R5']) + cell(S.E, 1, tr('prgx-givenE'), 'prg-gs');
-    PY.forEach(y => PMAP.E.forEach((p,i) => {
+    yrs.forEach(y => PMAP.E.forEach((p,i) => {
       e += cell(ebit ? pct(ebit[y], p) : null, 1, tr('prgx-runs'), (i===0?'prg-gs ':'')+(i===1?'prg-base':''), pl(p));
     }));
     h += e + '</tr>';
     h += fcRow(VARS[2], tr('prgx-start'), ['A3','R3']);
     h += fcRow(VARS[3], tr('prgx-start'), ['A4','R3']);
-    document.getElementById('prg-prog').innerHTML = h + '</tbody>';
+    document.getElementById(id).innerHTML = h + '</tbody>';
+  }
+  function renderProg(){
+    renderProgTab('prg-prog',  PY.slice(0,2));
+    renderProgTab('prg-prog2', PY.slice(2));
     document.getElementById('prg-legend').textContent = tr('prgx-legend');
   }
 
   function renderFak(){
     const pc = '<th class="prg-gs">P10</th><th>P50</th><th>P90</th>';
-    let h = '<thead><tr><th rowspan="2"></th><th colspan="3" class="prg-gs prg-c">2025</th><th colspan="3" class="prg-gs prg-c">2026</th></tr><tr>'+pc+pc+'</tr></thead><tbody>';
+    let h = '<thead><tr><th rowspan="2"></th>'+PY.map(y => '<th colspan="3" class="prg-gs prg-c">'+y+'</th>').join('')+'</tr><tr>'+PY.map(() => pc).join('')+'</tr></thead><tbody>';
     VARS.forEach(v => {
       h += '<tr><td><span class="prg-name">'+tr('prgx-'+v.k)+'</span>'+tags([v.a])+'</td>';
       PY.forEach(y => [.1,.5,.9].forEach((p,i) => {
@@ -2804,7 +2940,7 @@ function buildAkzentDict() {
     document.getElementById('prg-fak').innerHTML = h + '</tbody>';
   }
 
-  // Abgleich Geschäftsjahr 2025: Ist laut Geschäftsbericht gegen die Modellwerte 2025 (live)
+  // Rückwärtstest 2025: Ist laut Geschäftsbericht 2025 gegen die Modellwerte 2025 (live)
   function renderIst(){
     const IST = {U:D.revenue[i25], E:D.ebit[i25], L:D.cash[i25], P:D.headcount[i25]};
     IST.K = (IST.U != null && IST.E != null) ? IST.U - IST.E : null;
@@ -2828,20 +2964,35 @@ function buildAkzentDict() {
     });
     document.getElementById('prg-ist').innerHTML = h + '</tbody>';
   }
-  // 1. Halbjahr 2026 (Ist, ungeprüft) – keine Modellwerte
-  function renderH1(){
-    const H = D.h1;
-    const chgPct = (a,b) => (a==null||b==null||b===0) ? ph() : ((a/b-1)*100 > 0 ? '+' : '') + nf((a/b-1)*100,1) + ' %';
-    const chgAbs = (a,b) => (a==null||b==null) ? ph() : (a-b > 0 ? '+' : '') + nf(a-b,0);
-    let h = '<thead><tr><th>'+tr('prgx-pos')+'</th><th>'+tr('prgx-h1now')+'</th><th>'+tr('prgx-h1cmp')+'</th><th>'+tr('prgx-chg')+'</th></tr></thead><tbody>';
-    h += '<tr><td>'+tr('prgx-h1-U')+'</td><td>'+nf(H.rev26,0)+'</td><td>'+nf(H.rev25,0)+' <span class="prg-src">('+tr('prgx-h1-v25')+')</span></td><td>'+chgPct(H.rev26,H.rev25)+'</td></tr>';
-    h += '<tr><td>'+tr('prgx-h1-E')+'</td><td class="'+(H.ebit26<0?'neg':'pos')+'">'+(H.ebit26>0?'+':'')+nf(H.ebit26,0)+'</td><td class="'+(H.ebit25<0?'neg':'pos')+'">'+(H.ebit25>0?'+':'')+nf(H.ebit25,0)+' <span class="prg-src">('+tr('prgx-h1-v25')+')</span></td><td>'+chgAbs(H.ebit26,H.ebit25)+'</td></tr>';
-    h += '<tr><td>'+tr('prgx-h1-L')+'</td><td>'+nf(H.cash0626,0)+'</td><td>'+nf(H.cash1225,0)+' <span class="prg-src">('+tr('prgx-h1-vL')+')</span></td><td>'+chgPct(H.cash0626,H.cash1225)+'</td></tr>';
+
+  // Abgleich 2026: Modell (Gesamtjahr, live) neben den unterjährigen Ist-Zahlen (ungeprüft)
+  function renderYtd(){
+    const Y = D.ytd26, y = '2026';
+    const model = k => PMAP[k].map(p => (k==='E') ? (ebit ? pct(ebit[y], p) : null) : (S[k]==null ? null : S[k]*r4(pct(srt[k][y], p))));
+    const num  = (x,plus) => x==null ? ph() : ((plus && x>0) ? '+' : '') + nf(x,0);
+    const chgP = (a,b) => (a==null||b==null||b===0) ? ph() : ((a/b-1)*100 > 0 ? '+' : '') + nf((a/b-1)*100,1) + ' %';
+    const chgA = (a,b) => (a==null||b==null) ? ph() : (a-b > 0 ? '+' : '') + nf(a-b,0);
+    const kost = o => (o.rev!=null && o.ebit!=null) ? o.rev - o.ebit : null;            // rechnerisch: Umsatz − EBIT
+    let h = '<thead><tr><th rowspan="2">'+tr('prgx-pos')+'</th><th colspan="3" class="prg-gs prg-c">'+tr('prgx-m26')+'</th><th colspan="4" class="prg-gs prg-c">'+tr('prgx-ytd')+'</th></tr><tr>'+
+            '<th class="prg-gs">'+tr('prgx-pess')+'</th><th>'+tr('prgx-base')+'</th><th>'+tr('prgx-opt')+'</th>'+
+            '<th class="prg-gs">'+tr('prgx-ytd-h1')+'</th><th>'+tr('prgx-ytd-9m')+'</th><th>'+tr('prgx-ytd-py')+'</th><th>'+tr('prgx-chg9')+'</th></tr></thead><tbody>';
+    function row(lab, u, k, dec, h1, m9, py, chg, cls){
+      const vals = model(k);
+      return '<tr'+(cls?' class="'+cls+'"':'')+'><td><span class="prg-name">'+lab+'</span><span class="prg-unit">'+u+'</span></td>'+
+        vals.map((v,i) => '<td class="'+(i===0?'prg-gs ':'')+(i===1?'prg-base':'')+'"><span class="prg-v"><span class="prg-pl">'+pl(PMAP[k][i])+'</span>'+(v==null?ph():nf(v,dec))+'</span></td>').join('')+
+        '<td class="prg-gs"><span class="prg-v">'+h1+'</span></td><td><span class="prg-v">'+m9+'</span></td><td><span class="prg-v">'+py+'</span></td><td><span class="prg-v">'+chg+'</span></td></tr>';
+    }
+    const um = tr('prgx-unit-m');
+    h += row(tr('prgx-U'),  um, 'U', 1, num(Y.h1.rev), num(Y.m9.rev), num(Y.m9py.rev), chgP(Y.m9.rev, Y.m9py.rev));
+    h += row(tr('prgx-Kd'), um, 'K', 1, num(kost(Y.h1)), num(kost(Y.m9)), num(kost(Y.m9py)), chgP(kost(Y.m9), kost(Y.m9py)));
+    h += row(tr('prgx-E'),  um, 'E', 1, num(Y.h1.ebit,true), num(Y.m9.ebit,true)+'<sup>¹</sup>', num(Y.m9py.ebit,true), chgA(Y.m9.ebit, Y.m9py.ebit), 'subtotal');
+    h += row(tr('prgx-Ls'), um, 'L', 1, num(Y.h1.cash), num(Y.m9.cash), num(Y.m9py.cash), chgP(Y.m9.cash, Y.m9py.cash));
+    h += row(tr('prgx-P'),  tr('prgx-unit-p2'), 'P', 0, tr('prgx-avg')+' '+num(Y.h1.empAvg)+'<sup>²</sup>', tr('prgx-approx')+' '+num(Y.m9.empApprox)+'<sup>³</sup>', '—', '—');
     document.getElementById('prg-hj').innerHTML = h + '</tbody>';
   }
 
-  window.prgRender = function(){ renderStart(); renderAssumpLabels(); renderProg(); renderFak(); renderIst(); renderH1(); };
-  window.__prg = {raw:raw, srt:srt, get ebit(){return ebit;}, S:S, pct:pct, N:N};   // für Prüfzwecke
+  window.prgRender = function(){ renderStart(); renderAssumpLabels(); renderProg(); renderFak(); renderIst(); renderYtd(); };
+  window.__prg = {raw:raw, srt:srt, get ebit(){return ebit;}, S:S, pct:pct, r4:r4, N:N, PY:PY, DEF:DEF, get par(){return par;}};   // für Prüfzwecke
   buildAssump(); simulate(); window.prgRender();
 })();
 </script>
